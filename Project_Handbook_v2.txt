@@ -1,0 +1,73 @@
+DeepMID 项目实战 2.0 避坑手册
+一、 环境与启动（离线与路径）
+启动环境：依然是老规矩，先激活环境再进目录。
+
+conda activate D:\MyEnvs\pSCNN
+
+cd D:\DeepMID-main（注意：代码和数据最好都放在 D 盘，路径里尽量别带中文或空格）。
+
+GPU 启动保命代码：如果以后换了机器，代码最开头必须加上 set_memory_growth，防止 TensorFlow 启动就把 4GB 显存吃干抹净。
+
+
+动态显存增长：通过代码 set_memory_growth(gpu, True) 强制 TensorFlow 按需取用，而非启动即占满。
+import tensorflow as tf
+gpu_devices = tf.config.experimental.list_physical_devices('GPU')
+if gpu_devices:
+    for gpu in gpu_devices:
+        tf.config.experimental.set_memory_growth(gpu, True)
+
+二、 核心参数与训练控制
+训练开关（btrain）：
+
+
+btrain = True：训练模式。如果 model/ 文件夹下没东西，必须先跑这个。
+
+btrain = False：预测模式。有 .h5 模型文件后，改这个直接出结果，省掉训练时间。
+
+训练量调整（n 和 epochs）：
+
+augment.py 里的 n：控制数据增强的规模。
+
+40000 太大容易崩，1000 到 5000 够用了。
+
+其中 8是batch，占显存，10是epoch，训练轮数
+
+DeepMID.py 里的 epochs：练多少轮。10 轮能到 90% 精度；如果不差电费，可以改 30 轮冲一波。
+
+显存死穴（Batch Size）：
+
+batch：不要设 16 或 32！ 3050 Ti 只有 4GB 显存，死守 batch=8。
+
+三、 文件夹与数据管理（必看）
+手动建文件夹：代码如果不自动生成，就手动在根目录下建两个文件夹：
+
+result/：放生成的图片（loss_accuracy.png）和分类结果（.csv）。
+
+model/：放训练好的 .h5 模型权重。
+
+数据解压：data/ 下的原始文件必须解压成文件夹。读取的是 Bruker 格式（包含 1r 等文件的那个目录）。
+
+四、 今天4.12新增的“实战经验”
+离线安装：如果 pip 报错，别硬连网。去下 .whl 离线包，版本对上就能装。
+
+显存清理（Garbage Collection）：看到日志里跳出 Garbage collection 别慌，那是 3050 Ti 在“喘气”清理碎片。只要不报 OOM，让它跑就行。
+
+精度判定：
+
+acc 和 val_acc 都要在 0.85 以上。
+
+如果两者差太多（比如 Acc 0.99，Val 0.5），那是过拟合了，得赶紧改 Dropout 或减小模型层数。
+
+文件路径配置：
+
+model_save_path 建议写成绝对路径：D:\DeepMID-main\model\model_1\。
+
+路径最后一定要带上斜杠 \。
+
+五、 下一步：拿白茶数据怎么办？
+准备数据：把老师给的白茶 Bruker 文件夹扔进 data/white_tea/。
+
+改代码读取：修改 readBruker 相关的路径，指向上面的文件夹。
+
+重新跑一遍流程：augment.py (生成 aug) -> DeepMID.py (btrain=True) -> 观察结果。
+

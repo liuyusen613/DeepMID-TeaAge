@@ -1,0 +1,258 @@
+================================================================================
+DEEPMID NMR DATA REORGANIZATION - ANALYSIS REPORT
+================================================================================
+
+Total valid NMR samples: 274
+  - Named (parsed from directory name): 197
+  - Mapped via Excel metadata: 54
+  - Unmapped (generic name): 23
+
+Solvent distribution:
+  DMSO: 107 samples
+  D2O:  166 samples
+  Other/Unknown: 1 samples
+
+Variety distribution (mapped samples only):
+  银针 (YZ): 88
+  牡丹 (MD): 82
+  寿眉 (SM): 81
+
+Origin distribution (mapped samples only):
+  天湖 (TH): 81
+  广福 (GF): 95
+  大延 (DY): 75
+
+Year distribution (mapped samples only):
+  1年: 81
+  3年: 94
+  7年: 76
+
+Province distribution (mapped samples only):
+  福州 (FZ): 132
+  福鼎 (FD): 119
+
+Pulse sequences:
+  noesy1d: 123
+  noesyppr1d: 109
+  noesygppr1d: 29
+  zg30: 2
+  deptsp135: 2
+  zgpr: 1
+  hsqcedetgpsp: 1
+  hmbcgplpndqf: 1
+  cosygpmfppqf: 1
+  noesypphpp: 1
+  zgpg30: 1
+  hmbclpndqf: 1
+  mlevphpp: 1
+  mlevgpph19: 1
+
+================================================================================
+TARGET DIRECTORY TREE
+================================================================================
+
+Design rationale (from DeepMID.py source code analysis):
+  - read_bruker_hs_base() uses os.listdir(data_folder) -> flat directory
+  - Each subfolder name becomes sample['name']
+  - Model loads pickle files from aug/ for training labels
+  - Target: two flat directories organized by solvent,
+    with standardized encoded sample names
+
+data/white_tea/
+
+data/white_tea/
+|
+├── D2O/
+│   ├── MD/ (53 samples)
+│   │   ├── DY/ (16 samples)
+│   │   │   ├── 1Y/ (6 samples)
+│   │   │   ├── 3Y/ (6 samples)
+│   │   │   └── 7Y/ (4 samples)
+│   │   ├── GF/ (20 samples)
+│   │   │   ├── 1Y/ (6 samples)
+│   │   │   ├── 3Y/ (8 samples)
+│   │   │   └── 7Y/ (6 samples)
+│   │   └── TH/ (17 samples)
+│   │   │   ├── 1Y/ (6 samples)
+│   │   │   ├── 3Y/ (6 samples)
+│   │   │   └── 7Y/ (5 samples)
+│   ├── SM/ (51 samples)
+│   │   ├── DY/ (18 samples)
+│   │   │   ├── 1Y/ (4 samples)
+│   │   │   ├── 3Y/ (8 samples)
+│   │   │   └── 7Y/ (6 samples)
+│   │   ├── GF/ (18 samples)
+│   │   │   ├── 1Y/ (6 samples)
+│   │   │   ├── 3Y/ (6 samples)
+│   │   │   └── 7Y/ (6 samples)
+│   │   └── TH/ (15 samples)
+│   │   │   ├── 1Y/ (5 samples)
+│   │   │   ├── 3Y/ (5 samples)
+│   │   │   └── 7Y/ (5 samples)
+│   ├── XX/ (10 samples)
+│   │   └── XX/ (10 samples)
+│   │   │   └── XY/ (10 samples)
+│   └── YZ/ (52 samples)
+│   │   ├── DY/ (16 samples)
+│   │   │   ├── 1Y/ (5 samples)
+│   │   │   ├── 3Y/ (5 samples)
+│   │   │   └── 7Y/ (6 samples)
+│   │   ├── GF/ (18 samples)
+│   │   │   ├── 1Y/ (8 samples)
+│   │   │   ├── 3Y/ (6 samples)
+│   │   │   └── 7Y/ (4 samples)
+│   │   └── TH/ (18 samples)
+│   │   │   ├── 1Y/ (6 samples)
+│   │   │   ├── 3Y/ (6 samples)
+│   │   │   └── 7Y/ (6 samples)
+│
+├── DMSO/
+│   ├── MD/ (29 samples)
+│   │   ├── DY/ (8 samples)
+│   │   │   ├── 1Y/ (4 samples)
+│   │   │   ├── 3Y/ (2 samples)
+│   │   │   └── 7Y/ (2 samples)
+│   │   ├── GF/ (9 samples)
+│   │   │   ├── 1Y/ (2 samples)
+│   │   │   ├── 3Y/ (2 samples)
+│   │   │   └── 7Y/ (5 samples)
+│   │   └── TH/ (12 samples)
+│   │   │   ├── 1Y/ (3 samples)
+│   │   │   ├── 3Y/ (4 samples)
+│   │   │   └── 7Y/ (5 samples)
+│   ├── SM/ (30 samples)
+│   │   ├── DY/ (10 samples)
+│   │   │   ├── 1Y/ (3 samples)
+│   │   │   ├── 3Y/ (5 samples)
+│   │   │   └── 7Y/ (2 samples)
+│   │   ├── GF/ (6 samples)
+│   │   │   ├── 1Y/ (2 samples)
+│   │   │   ├── 3Y/ (2 samples)
+│   │   │   └── 7Y/ (2 samples)
+│   │   └── TH/ (14 samples)
+│   │   │   ├── 1Y/ (3 samples)
+│   │   │   ├── 3Y/ (5 samples)
+│   │   │   └── 7Y/ (6 samples)
+│   ├── XX/ (12 samples)
+│   │   └── XX/ (12 samples)
+│   │   │   └── XY/ (12 samples)
+│   └── YZ/ (36 samples)
+│   │   ├── DY/ (7 samples)
+│   │   │   ├── 1Y/ (3 samples)
+│   │   │   ├── 3Y/ (2 samples)
+│   │   │   └── 7Y/ (2 samples)
+│   │   ├── GF/ (24 samples)
+│   │   │   ├── 1Y/ (7 samples)
+│   │   │   ├── 3Y/ (15 samples)
+│   │   │   └── 7Y/ (2 samples)
+│   │   └── TH/ (5 samples)
+│   │   │   ├── 1Y/ (2 samples)
+│   │   │   ├── 3Y/ (1 samples)
+│   │   │   └── 7Y/ (2 samples)
+│
+├── Unknown/
+│   └── XX/ (1 samples)
+│   │   └── XX/ (1 samples)
+│   │   │   └── XY/ (1 samples)
+│
+
+Leaf naming convention: {V}_{O}_{Y}_{P}_{Solvent}_{Seq}_rep{R}
+  V = Variety (YZ=银针, MD=牡丹, SM=寿眉)
+  O = Origin (TH=天湖, GF=广福, DY=大延)
+  Y = Year (1Y, 3Y, 7Y)
+  P = Province (FZ=福州, FD=福鼎)
+  Seq = Pulse sequence (noesy1d, noesyppr1d, etc.)
+  R = Replicate number
+Example: YZ_TH_1Y_FD_DMSO_noesy1d_rep1
+
+================================================================================
+MAPPING LIST (random 15 samples)
+================================================================================
+
+  Original: 20221013\48 - noesyppr1d - 牡丹天湖 1 年 - 福州 - 重水 - 2
+    -> Metadata: variety=牡丹, origin=天湖, year=1, province=福州, solvent=D2O, repeat=2, seq=noesyppr1d
+    -> Target:   data/white_tea/D2O/MD_TH_1Y_FZ_D2O_noesyppr1d_rep2/
+
+  Original: 20220701\14
+    -> Metadata: variety=牡丹, origin=大延, year=3, province=福州, solvent=D2O, repeat=1, seq=noesy1d
+    -> Target:   data/white_tea/D2O/MD_DY_3Y_FZ_D2O_noesy1d_rep1/
+
+  Original: 20230410\26 - noesy1d - 寿眉大延 3 年 - 福鼎 - dmso - 1
+    -> Metadata: variety=寿眉, origin=大延, year=3, province=福鼎, solvent=DMSO, repeat=1, seq=noesy1d
+    -> Target:   data/white_tea/DMSO/SM_DY_3Y_FD_DMSO_noesy1d_rep1/
+
+  Original: 20230410\1 - zg30 - 银针广福 3 年 - 福鼎 - dmso - 1
+    -> Metadata: variety=银针, origin=广福, year=3, province=福鼎, solvent=DMSO, repeat=1, seq=zg30
+    -> Target:   data/white_tea/DMSO/YZ_GF_3Y_FD_DMSO_zg30_rep1/
+
+  Original: 20221013\50 - noesyppr1d - 寿眉天湖 7 年 - 福州 - 重水 - 2
+    -> Metadata: variety=寿眉, origin=天湖, year=7, province=福州, solvent=D2O, repeat=2, seq=noesyppr1d
+    -> Target:   data/white_tea/D2O/SM_TH_7Y_FZ_D2O_noesyppr1d_rep2/
+
+  Original: 20220904\9 - noesy1d - 寿眉广福 7 年 - 福州 - dmso
+    -> Metadata: variety=寿眉, origin=广福, year=7, province=福州, solvent=DMSO, repeat=1, seq=noesy1d
+    -> Target:   data/white_tea/DMSO/SM_GF_7Y_FZ_DMSO_noesy1d_rep1/
+
+  Original: 20220904\19 - noesy1d - 银针大延 1 年 - 福州 - dmso
+    -> Metadata: variety=银针, origin=大延, year=1, province=福州, solvent=DMSO, repeat=1, seq=noesy1d
+    -> Target:   data/white_tea/DMSO/YZ_DY_1Y_FZ_DMSO_noesy1d_rep1/
+
+  Original: 20220701\18
+    -> Metadata: variety=寿眉, origin=大延, year=7, province=福州, solvent=D2O, repeat=1, seq=noesy1d
+    -> Target:   data/white_tea/D2O/SM_DY_7Y_FZ_D2O_noesy1d_rep1/
+
+  Original: 20220701\15
+    -> Metadata: variety=牡丹, origin=大延, year=7, province=福州, solvent=D2O, repeat=1, seq=noesy1d
+    -> Target:   data/white_tea/D2O/MD_DY_7Y_FZ_D2O_noesy1d_rep1/
+
+  Original: 20221024\43 - noesyppr1d - 牡丹天湖 3 年 - 福鼎 - 重水 - 1
+    -> Metadata: variety=牡丹, origin=天湖, year=3, province=福鼎, solvent=D2O, repeat=1, seq=noesyppr1d
+    -> Target:   data/white_tea/D2O/MD_TH_3Y_FD_D2O_noesyppr1d_rep1/
+
+  Original: 20221024\41 - noesyppr1d - 牡丹天湖 1 年 - 福鼎 - 重水 - 1
+    -> Metadata: variety=牡丹, origin=天湖, year=1, province=福鼎, solvent=D2O, repeat=1, seq=noesyppr1d
+    -> Target:   data/white_tea/D2O/MD_TH_1Y_FD_D2O_noesyppr1d_rep1/
+
+  Original: 20221013\10 - noesyppr1d - 牡丹广福 3 年 - 福州 - 重水 - 2
+    -> Metadata: variety=牡丹, origin=广福, year=3, province=福州, solvent=D2O, repeat=2, seq=noesyppr1d
+    -> Target:   data/white_tea/D2O/MD_GF_3Y_FZ_D2O_noesyppr1d_rep2/
+
+  Original: 20221024\44 - noesyppr1d - 牡丹天湖 3 年 - 福鼎 - 重水 - 2
+    -> Metadata: variety=牡丹, origin=天湖, year=3, province=福鼎, solvent=D2O, repeat=2, seq=noesyppr1d
+    -> Target:   data/white_tea/D2O/MD_TH_3Y_FD_D2O_noesyppr1d_rep2/
+
+  Original: 20221013\5 - noesyppr1d - 寿眉广福 1 年 - 福州 - 重水 - 1
+    -> Metadata: variety=寿眉, origin=广福, year=1, province=福州, solvent=D2O, repeat=1, seq=noesyppr1d
+    -> Target:   data/white_tea/D2O/SM_GF_1Y_FZ_D2O_noesyppr1d_rep1/
+
+  Original: 20220922\2 - noesy1d - 牡丹天湖 1 年 - 福鼎 - dmso - 2
+    -> Metadata: variety=牡丹, origin=天湖, year=1, province=福鼎, solvent=DMSO, repeat=2, seq=noesy1d
+    -> Target:   data/white_tea/DMSO/MD_TH_1Y_FD_DMSO_noesy1d_rep2/
+
+================================================================================
+UNMAPPED SAMPLES (23) - NEED MANUAL REVIEW
+================================================================================
+
+  20220701\37: seq=noesy1d, solvent=DMSO
+  20220701\38: seq=noesy1d, solvent=DMSO
+  20220701\39: seq=noesy1d, solvent=DMSO
+  20220701\40: seq=noesy1d, solvent=DMSO
+  20220701\41: seq=noesy1d, solvent=DMSO
+  20220701\42: seq=noesy1d, solvent=DMSO
+  20220701\43: seq=noesy1d, solvent=DMSO
+  20220708几种代谢物+样品制备比例筛选\19: seq=noesygppr1d, solvent=D2O
+  20220708几种代谢物+样品制备比例筛选\20: seq=noesygppr1d, solvent=D2O
+  20220708几种代谢物+样品制备比例筛选\21: seq=noesygppr1d, solvent=D2O
+  20220708几种代谢物+样品制备比例筛选\22: seq=noesygppr1d, solvent=D2O
+  20220708几种代谢物+样品制备比例筛选\23: seq=noesygppr1d, solvent=D2O
+  20220708几种代谢物+样品制备比例筛选\24: seq=noesygppr1d, solvent=D2O
+  20220708几种代谢物+样品制备比例筛选\999: seq=noesygppr1d, solvent=D2O
+  20220708几种代谢物+样品制备比例筛选\99999: seq=noesygppr1d, solvent=Unknown
+  20220922\13: seq=noesy1d, solvent=DMSO
+  20220922\21: seq=noesy1d, solvent=DMSO
+  20220922\39: seq=noesy1d, solvent=DMSO
+  20220922\7: seq=noesy1d, solvent=DMSO
+  20220922\8: seq=noesy1d, solvent=DMSO
+  20221013\23: seq=noesygppr1d, solvent=D2O
+  20221013\24: seq=noesygppr1d, solvent=D2O
+  20221013\25: seq=noesygppr1d, solvent=D2O
