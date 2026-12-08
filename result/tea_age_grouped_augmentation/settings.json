@@ -1,0 +1,22 @@
+{
+  "historical_train_samples": 34,
+  "eligible_train_spectra": 65,
+  "development_samples": 18,
+  "development_spectra": 35,
+  "validation_samples": 16,
+  "holdout_samples": 18,
+  "checkpoints": [
+    100,
+    300,
+    600,
+    1000,
+    1500
+  ],
+  "seed": 42,
+  "max_shift_ppm": 0.0087890625,
+  "noise_sd": [
+    0.0003,
+    0.0012
+  ],
+  "selection": "Highest internal validation ROC AUC; earliest step breaks ties."
+}

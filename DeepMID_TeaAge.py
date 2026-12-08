@@ -313,30 +313,22 @@ class SpatialPyramidPooling(Layer):
         base_config = super().get_config()
         return dict(list(base_config.items()) + list(config.items()))
 
+    def compute_output_shape(self, input_shape):
+        return (input_shape[0], self.num_outputs_per_channel * input_shape[-1])
+
     def call(self, x, mask=None):
-        input_shape = K.shape(x)
-        num_rows = input_shape[1]
-        num_cols = input_shape[2]
-        row_length = [K.cast(num_rows,'float32')/i for i in self.pool_list]
-        col_length = [K.cast(num_cols,'float32')/i for i in self.pool_list]
+        height, width = tf.shape(x)[1], tf.shape(x)[2]
         outputs = []
-        for pool_num, num_pool_regions in enumerate(self.pool_list):
-            for ix in range(num_pool_regions):
-                for iy in range(num_pool_regions):
-                    x1 = K.cast(K.round(ix*col_length[pool_num]), 'int32')
-                    x2 = K.cast(K.round(ix*col_length[pool_num]+col_length[pool_num]), 'int32')
-                    y1 = K.cast(K.round(iy*row_length[pool_num]), 'int32')
-                    y2 = K.cast(K.round(iy*row_length[pool_num]+row_length[pool_num]), 'int32')
-                    x_crop = x[:, y1:y2, x1:x2, :]
-                    pooled_val = K.max(K.reshape(x_crop, (input_shape[0], y2-y1, x2-x1, input_shape[3])),
-                                       axis=(1,2))
-                    outputs.append(pooled_val)
-        if self.dim_ordering == 'channels_last':
-            outputs = K.concatenate(outputs, axis=0)
-            outputs = K.reshape(outputs, (self.num_outputs_per_channel, input_shape[0], self.nb_channels))
-            outputs = K.permute_dimensions(outputs, (1,0,2))
-            outputs = K.reshape(outputs, (input_shape[0], self.num_outputs_per_channel*self.nb_channels))
-        return outputs
+        for level in self.pool_list:
+            rows = tf.cast(tf.round(tf.range(level + 1, dtype=tf.float32)
+                                    * tf.cast(height, tf.float32) / level), tf.int32)
+            cols = tf.cast(tf.round(tf.range(level + 1, dtype=tf.float32)
+                                    * tf.cast(width, tf.float32) / level), tf.int32)
+            for ix in range(level):
+                for iy in range(level):
+                    region = x[:, rows[iy]:rows[iy+1], cols[ix]:cols[ix+1], :]
+                    outputs.append(tf.reduce_max(region, axis=(1, 2)))
+        return tf.concat(outputs, axis=1)
 
 
 def build_deepmid(input_len, num_conv=8, lr=0.0001):
@@ -358,7 +350,7 @@ def build_deepmid(input_len, num_conv=8, lr=0.0001):
     conv_R = conv_branch(inp_R)
     conv_S = conv_branch(inp_S)
     merged = layers.concatenate([conv_R, conv_S], axis=2)
-    merged = tf.expand_dims(merged, -1)
+    merged = layers.Reshape((int(merged.shape[1]), int(merged.shape[2]), 1))(merged)
     merged = layers.Conv2D(128, (5,5), strides=(2,2), padding='same')(merged)
     merged = layers.Activation('relu')(merged)
     spp = SpatialPyramidPooling([1,2,3,4])(merged)

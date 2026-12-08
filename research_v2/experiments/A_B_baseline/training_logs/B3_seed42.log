@@ -1,0 +1,5 @@
+2026-12-06T17:37:35+08:00 B3_seed42 manifest=ef6cfd015b9dfe18caf425200ead8f5f2d580f77e6c865d2c6e6618d508d3856
+YZ train=8 val=3 input=8192 model_features=5 correct=2/3
+MD train=9 val=3 input=8192 model_features=5 correct=3/3
+SM train=8 val=3 input=8192 model_features=5 correct=2/3
+{'n': 9, 'correct': 7, 'accuracy': 0.7777777777777778, 'macro_f1': 0.75, 'balanced_accuracy': 0.7777777777777777}

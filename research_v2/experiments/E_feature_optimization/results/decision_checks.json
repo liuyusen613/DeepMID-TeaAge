@@ -1,0 +1,67 @@
+{
+  "E1": {
+    "criteria": {
+      "validation_macro_f1_above_b1": false,
+      "corrected_yz_or_sm": false,
+      "preserved_all_b1_correct": true,
+      "loo_macro_f1_at_least_b1": true,
+      "loo_yz_1_3_errors_not_higher": true,
+      "loo_sm_3_7_errors_not_higher": true
+    },
+    "passes": false,
+    "corrected_yz_or_sm_ids": [],
+    "regressed_ids": [],
+    "validation_macro_f1": 0.7746031746031746,
+    "b1_validation_macro_f1": 0.7746031746031746,
+    "loo_macro_f1": 0.6888888888888888,
+    "b1_loo_macro_f1": 0.6888888888888888,
+    "loo_yz_1_3_errors": 1,
+    "b1_loo_yz_1_3_errors": 1,
+    "loo_sm_3_7_errors": 2,
+    "b1_loo_sm_3_7_errors": 2
+  },
+  "E2": {
+    "criteria": {
+      "validation_macro_f1_above_b1": false,
+      "corrected_yz_or_sm": false,
+      "preserved_all_b1_correct": true,
+      "loo_macro_f1_at_least_b1": true,
+      "loo_yz_1_3_errors_not_higher": true,
+      "loo_sm_3_7_errors_not_higher": true
+    },
+    "passes": false,
+    "corrected_yz_or_sm_ids": [],
+    "regressed_ids": [],
+    "validation_macro_f1": 0.7746031746031746,
+    "b1_validation_macro_f1": 0.7746031746031746,
+    "loo_macro_f1": 0.6888888888888888,
+    "b1_loo_macro_f1": 0.6888888888888888,
+    "loo_yz_1_3_errors": 1,
+    "b1_loo_yz_1_3_errors": 1,
+    "loo_sm_3_7_errors": 2,
+    "b1_loo_sm_3_7_errors": 2
+  },
+  "E3": {
+    "criteria": {
+      "validation_macro_f1_above_b1": false,
+      "corrected_yz_or_sm": false,
+      "preserved_all_b1_correct": false,
+      "loo_macro_f1_at_least_b1": false,
+      "loo_yz_1_3_errors_not_higher": false,
+      "loo_sm_3_7_errors_not_higher": false
+    },
+    "passes": false,
+    "corrected_yz_or_sm_ids": [],
+    "regressed_ids": [
+      "YZ_DY_7Y_FD"
+    ],
+    "validation_macro_f1": 0.6793650793650793,
+    "b1_validation_macro_f1": 0.7746031746031746,
+    "loo_macro_f1": 0.13398692810457516,
+    "b1_loo_macro_f1": 0.6888888888888888,
+    "loo_yz_1_3_errors": 6,
+    "b1_loo_yz_1_3_errors": 1,
+    "loo_sm_3_7_errors": 5,
+    "b1_loo_sm_3_7_errors": 2
+  }
+}

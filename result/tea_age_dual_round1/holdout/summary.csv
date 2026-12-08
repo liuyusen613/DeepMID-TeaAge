@@ -1,0 +1,9 @@
+﻿route,grade,correct,total,accuracy,one_as_three,three_as_one
+route_a,ALL,11,18,0.6111111111111112,3,2
+route_a,YZ,2,6,0.3333333333333333,1,2
+route_a,MD,4,6,0.6666666666666666,1,0
+route_a,SM,5,6,0.8333333333333334,1,0
+route_b,ALL,9,18,0.5,1,3
+route_b,YZ,2,6,0.3333333333333333,0,2
+route_b,MD,3,6,0.5,1,0
+route_b,SM,4,6,0.6666666666666666,0,1

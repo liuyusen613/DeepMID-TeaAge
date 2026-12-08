@@ -1,0 +1,4 @@
+﻿method,historical_correct,historical_total,repeated_mean_accuracy,repeated_sd_accuracy
+grade_distance,11,18,0.611111111111111,0.09475587393582685
+grade_model,13,18,0.7499999999999999,0.10725636657371365
+shared_model,15,18,0.7407407407407408,0.08968498721796096

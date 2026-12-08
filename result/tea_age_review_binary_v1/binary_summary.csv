@@ -1,0 +1,7 @@
+﻿task,method,correct,holdout,training_samples,validation_accuracy,strength
+YZ_1Y_3Y,direct,1,4,8,0.59375,0.01
+YZ_1Y_3Y,original_pairwise,2,4,8,,
+YZ_1Y_3Y,distance,1,4,8,,
+MD_3Y_7Y,direct,3,4,8,0.875,1.0
+MD_3Y_7Y,original_pairwise,4,4,8,,
+MD_3Y_7Y,distance,2,4,8,,

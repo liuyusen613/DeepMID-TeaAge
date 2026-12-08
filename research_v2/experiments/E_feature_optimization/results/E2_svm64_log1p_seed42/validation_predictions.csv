@@ -1,0 +1,10 @@
+﻿arm,experiment_id,sample_id,grade,true_year,split,predicted_year,correct,views,score_kind,top_gap,score_1Y,score_3Y,score_7Y,b1_predicted_year,b1_correct,prediction_changed,outcome_vs_b1
+E2,E2_svm64_log1p_seed42,YZ_DY_7Y_FD,YZ,7Y,validation,7Y,True,2,SVM_ovr_decision_score,1.035147007206419,-0.14188583458431778,1.071287122595573,2.106434129801992,7Y,True,False,both_correct
+E2,E2_svm64_log1p_seed42,YZ_GF_1Y_FZ,YZ,1Y,validation,3Y,False,2,SVM_ovr_decision_score,1.4828681433208428,0.7873717734988126,2.2702399168196554,-0.2386799307960513,3Y,False,False,both_wrong
+E2,E2_svm64_log1p_seed42,YZ_GF_3Y_FD,YZ,3Y,validation,3Y,True,2,SVM_ovr_decision_score,1.1761433228400526,-0.1572808269207908,2.161462854097386,0.9853195312573333,3Y,True,False,both_correct
+E2,E2_svm64_log1p_seed42,MD_DY_3Y_FZ,MD,3Y,validation,3Y,True,2,SVM_ovr_decision_score,1.3627171839713619,0.8553761108500566,2.2180932948214185,-0.17655390319480851,3Y,True,False,both_correct
+E2,E2_svm64_log1p_seed42,MD_GF_1Y_FD,MD,1Y,validation,1Y,True,1,SVM_ovr_decision_score,1.39058488098222,2.240434250413389,-0.2129288445695899,0.8498493694311691,1Y,True,False,both_correct
+E2,E2_svm64_log1p_seed42,MD_TH_7Y_FZ,MD,7Y,validation,7Y,True,2,SVM_ovr_decision_score,0.9852723957213343,-0.21634700913515784,1.167194553422689,2.1524669491440234,7Y,True,False,both_correct
+E2,E2_svm64_log1p_seed42,SM_DY_3Y_FD,SM,3Y,validation,7Y,False,2,SVM_ovr_decision_score,1.263712967067169,0.9302800381783225,-0.17667305310720446,2.1939930052454915,7Y,False,False,both_wrong
+E2,E2_svm64_log1p_seed42,SM_TH_1Y_FZ,SM,1Y,validation,1Y,True,2,SVM_ovr_decision_score,1.1751070764852733,2.150598415351665,0.9754913388663917,-0.1422867175567557,1Y,True,False,both_correct
+E2,E2_svm64_log1p_seed42,SM_TH_7Y_FD,SM,7Y,validation,7Y,True,2,SVM_ovr_decision_score,1.2787467213553616,-0.23184833025400647,0.957432000374141,2.2361787217295026,7Y,True,False,both_correct

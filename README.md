@@ -7,6 +7,8 @@
 
 本仓库将孪生卷积神经网络框架 **DeepMID**（双输入 CNN + 空间金字塔池化 SPP）迁移到**白茶年份鉴别**任务：给定两份白茶 <sup>1</sup>H-NMR 光谱，判断是否来自同一年份（1 年 / 3 年 / 7 年），可用于年份造假筛查。
 
+Windows 用户可在 [GitHub Releases](https://github.com/liuyusen613/DeepMID-TeaAge/releases) 下载 v1.1，完整解压后双击 `Start_DeepMID-TeaAge.cmd`。
+
 ```
 Input R (32724,1)              Input S (32724,1)
     │                              │
@@ -85,6 +87,37 @@ python DeepMID.py
 ```
 
 **数据说明**：NMR 原始数据（Bruker 格式，D2O/DMSO 两组）不随仓库发布，请将数据放入 `data_processed/D2O_FLAT/` 等目录后运行；数据划分记录见 [model/tea_age/holdout_dirs.json](model/tea_age/holdout_dirs.json)（seed=42 可复现）。
+
+## 双路线白茶年份实验
+
+输入已知茶类的 D₂O 一维 ¹H NMR 谱，输出该茶类的 1 年、3 年、7 年平均匹配分和最高分对应的年份。路线 A 调用[现有网页](deliverables/tea_age_web/index.html)的 64 谱区逻辑回归训练和预测代码。路线 B 使用 `DeepMID_TeaAge.py` 中的双输入 CNN + SPP，输入为 8192 点的谱图序列。
+
+### 首轮运行
+
+需要项目 Miniconda `pSCNN` 环境和 PATH 上的 Node.js。在 `DeepMID-main` 中运行以下命令，每次训练和评估使用新的输出目录。以下命令使用 CPU，与首轮实验一致。建议使用生成权重时的 TensorFlow 环境加载权重。
+
+```powershell
+conda activate pSCNN
+python tea_age_dual.py --cpu fit --out result/tea_age_dual_repeat/models
+python tea_age_dual.py --cpu evaluate --bundle result/tea_age_dual_repeat/models --out result/tea_age_dual_repeat/holdout --historical-web
+python tea_age_dual.py --cpu predict --bundle result/tea_age_dual_repeat/models --grade YZ --spectra your-spectrum.csv
+```
+
+默认从本地 `deliverables/tea_age_web_samples/` 的网站样本索引读取登记年份和实物茶样编号。该目录的数据由研究项目保管。使用自己的数据训练或评估时，请传入下文所述的 `--manifest`。已有的 18 份留出茶样用于首轮探索比较。按种子 42 从其余 34 份中每个茶类和年份各抽 1 份做验证，余下 25 份是两条路线共同的训练茶样和参考库。两条路线读取相同的代表谱，统一使用 0.5–9.5 ppm、局部分位数基线和 4.5–5.1 ppm 水峰屏蔽。每步给 DeepMID 三组同年对及三组跨年对，各组合抽一对不同实物茶样，位移和噪声增强仅用于训练。验证茶样逐份对照训练参考库。每个茶类在第 100、300 和 600 步分别验证，依次按验证年份命中数最高、三种年份组合的平均匹配 ROC AUC 最高、步数最早选定权重。
+
+- `models/development_samples.csv` 记录训练和验证样品编号，`models/bundle.json` 记录参考样品和选定步数。
+- `models/validation_pairs.csv` 给出 1/3、3/7、1/7 三种组合的正负样本命中数和 ROC AUC。
+- `models/YZ.web.json` 等模型可导入现有网页。DeepMID 的 `.weights.h5`、`.references.npy` 和 `bundle.json` 随模型目录一起保留。
+- `holdout/predictions.csv` 给出逐样品登记年份、两条路线的预测和各自的三个平均匹配分。`summary.csv` 给出总计及各茶类准确率、1→3 和 3→1 次数，`confusion.csv` 给出完整的年份混淆矩阵。
+- `--historical-web` 额外导出网页原有自动预设在这 18 份样品上的重放结果，以及历史记录 15/18。
+
+首轮同题比较中，网页路线判对 11/18，DeepMID 判对 9/18。1→3 从 3 次降到 1 次，3→1 从 2 次升到 3 次。这批样品的 1↔3 错判合计少 1 次，总命中少 2 份。原网页预设重放为 15/18，使用的是原有参考库和模型。可查看[逐样品结果](result/tea_age_dual_round1/holdout/predictions.csv)、[准确率汇总](result/tea_age_dual_round1/holdout/summary.csv)和[年份混淆矩阵](result/tea_age_dual_round1/holdout/confusion.csv)。
+
+### 新样品和独立验证
+
+`predict` 接受茶类代码 `YZ`、`MD`、`SM` 或中文名，并可用 `--out` 保存 JSON。`--spectra` 可接收同一份茶样的多条重复测量。每条 CSV 为 `ppm,intensity` 两列，覆盖 0.5–9.5 ppm。程序先逐条预处理再平均，每份实物茶样在参考库中占一项。CSV 的 D₂O 和 ¹H 条件由采集记录确认。
+
+自定义实验清单采用 UTF-8 CSV，列名为 `sample_id,grade,year,split,path`。`year` 填 `1Y`、`3Y` 或 `7Y`，`split` 填 `train`、`validation` 或 `test`，相对路径以清单目录为基准。同一份茶样的重复谱使用同一 `sample_id` 和同一分组。每个茶类的每个年份至少填两份训练茶样及一份验证茶样。用 `fit --manifest` 训练自定义清单。参数固定后，另建一份 `split` 均为 `test` 的独立样品清单，用 `evaluate --manifest` 和已保存的模型目录运行评估。
 
 ## 关键设计
 

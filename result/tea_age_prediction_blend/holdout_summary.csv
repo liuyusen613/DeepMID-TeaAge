@@ -1,0 +1,4 @@
+﻿rule,correct,total
+original,14,18
+tuned,15,18
+spectral_distance,11,18

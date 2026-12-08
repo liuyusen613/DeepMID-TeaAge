@@ -1,0 +1,10 @@
+﻿tea_type,age_year,register_identities,expected_register_replicates,identified_identities,d2o_primary_identities,d2o_primary_spectra,dmso_comparison_identities,dmso_comparison_spectra,primary_train_ids,primary_validation_ids,primary_test_ids
+YZ,1,6,12,6,6,12,4,8,3,1,2
+YZ,3,6,12,6,6,12,4,5,3,1,2
+YZ,7,6,12,5,5,10,3,4,2,1,2
+MD,1,6,12,6,6,11,4,6,3,1,2
+MD,3,6,12,6,6,12,4,7,3,1,2
+MD,7,6,12,6,6,9,4,7,3,1,2
+SM,1,6,12,6,5,10,4,5,2,1,2
+SM,3,6,12,6,6,12,4,6,3,1,2
+SM,7,6,12,6,6,12,4,9,3,1,2

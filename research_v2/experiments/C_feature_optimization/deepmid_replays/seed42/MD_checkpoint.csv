@@ -1,0 +1,4 @@
+﻿grade,steps,year_pair,same_correct,same_total,cross_correct,cross_total,auc,age_correct,age_total,selected
+MD,300,1Y/3Y,0,6,4,6,0.36111111111111116,1,3,True
+MD,300,1Y/7Y,3,6,4,6,0.7222222222222222,1,3,True
+MD,300,3Y/7Y,3,6,2,6,0.5277777777777778,1,3,True

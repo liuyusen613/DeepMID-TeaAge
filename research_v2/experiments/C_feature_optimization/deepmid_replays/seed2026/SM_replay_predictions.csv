@@ -1,0 +1,4 @@
+﻿sample_id,grade,split,true_year,predicted_year,correct,views,score_kind,top_gap,score_1Y,score_3Y,score_7Y
+SM_DY_3Y_FD,SM,validation,3Y,1Y,False,2,DeepMID_mean_match_score,0.00030344724655151367,0.5072722434997559,0.5064323544502258,0.5069687962532043
+SM_TH_1Y_FZ,SM,validation,1Y,1Y,True,2,DeepMID_mean_match_score,2.5570392608642578e-05,0.5068545937538147,0.50645512342453,0.506829023361206
+SM_TH_7Y_FD,SM,validation,7Y,1Y,False,2,DeepMID_mean_match_score,4.565715789794922e-05,0.5068898797035217,0.5059351921081543,0.5068442225456238

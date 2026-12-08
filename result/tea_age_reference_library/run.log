@@ -1,0 +1,21 @@
+Failed to find real location of D:\python\python.exe
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796447398.522649   26420 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796447403.671811   26420 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[GPU] None found, using CPU
+Finished historical: 34 references, 18 unknown samples
+Finished group_01: 34 references, 18 unknown samples
+Finished group_02: 34 references, 18 unknown samples
+Finished group_03: 34 references, 18 unknown samples
+Finished group_04: 34 references, 18 unknown samples
+Finished group_05: 34 references, 18 unknown samples
+Finished group_06: 34 references, 18 unknown samples
+Finished group_07: 34 references, 18 unknown samples
+Finished group_08: 34 references, 18 unknown samples
+Finished group_09: 34 references, 18 unknown samples
+Finished group_10: 34 references, 18 unknown samples
+Finished group_11: 34 references, 18 unknown samples
+Finished group_12: 34 references, 18 unknown samples
+[{'method': 'grade_distance', 'historical_correct': 11, 'historical_total': 18, 'repeated_mean_accuracy': 0.611111111111111, 'repeated_sd_accuracy': 0.09475587393582685}, {'method': 'grade_model', 'historical_correct': 13, 'historical_total': 18, 'repeated_mean_accuracy': 0.7499999999999999, 'repeated_sd_accuracy': 0.10725636657371365}, {'method': 'shared_model', 'historical_correct': 15, 'historical_total': 18, 'repeated_mean_accuracy': 0.7407407407407408, 'repeated_sd_accuracy': 0.08968498721796096}]

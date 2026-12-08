@@ -1,0 +1,13 @@
+﻿sample_id,solvent,pulse_sequence,replicate_id,count,experiment_ids,datasets,distinct_payloads
+YZ_GF_1Y_FD,DMSO,noesy1d,1,3,20220918/1 | 20230410/14 | 20230410/25,dmso_comparison | excluded | method_only,3
+YZ_GF_1Y_FD,DMSO,noesy1d,2,2,20220918/2 | 20230410/18,dmso_comparison | method_only,2
+YZ_GF_3Y_FD,DMSO,noesy1d,1,2,20220918/3 | 20230410/10,dmso_comparison | method_only,2
+SM_TH_7Y_FD,DMSO,noesy1d,1,2,20220922/11 | 20220929/2,dmso_comparison,2
+SM_DY_3Y_FD,D2O,noesygppr1d,1,2,20221024/3 | 20230410/12,d2o_primary | method_only,2
+SM_DY_3Y_FD,D2O,noesygppr1d,2,2,20221024/4 | 20230410/21,d2o_primary | method_only,2
+MD_GF_3Y_FD,D2O,noesygppr1d,1,2,20221024/27 | 20230410/13,d2o_primary | method_only,2
+MD_GF_3Y_FD,D2O,noesygppr1d,2,2,20221024/28 | 20230410/22,d2o_primary | method_only,2
+YZ_GF_1Y_FD,D2O,noesygppr1d,1,2,20221024/31 | 20230410/11,d2o_primary | method_only,2
+YZ_GF_1Y_FD,D2O,noesygppr1d,2,2,20221024/32 | 20230410/20,d2o_primary | method_only,2
+YZ_GF_3Y_FD,DMSO,deptsp135,1,2,20230410/24 | 20230410/7,method_only,2
+SM_DY_3Y_FD,DMSO,noesy1d,1,2,20230410/15 | 20230410/26,method_only,2

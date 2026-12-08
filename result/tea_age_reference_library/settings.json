@@ -1,0 +1,9 @@
+{
+  "solvent": "D2O",
+  "seed": 42,
+  "spectral_bins": 64,
+  "logistic_C": 0.03,
+  "score": "Mean pair similarity within each reference year, restricted to the known grade",
+  "historical_holdout": "Same 18 sample IDs as previously used",
+  "repeats": "Twelve seeded sample-level splits with 2 held out per grade/year cell"
+}

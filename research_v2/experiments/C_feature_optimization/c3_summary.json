@@ -1,0 +1,230 @@
+{
+  "queries": [
+    {
+      "seed": 42,
+      "prediction_counts": [
+        5,
+        0,
+        4
+      ],
+      "true_3Y_correct": 0,
+      "n_below_gap_001": 6,
+      "median_gap": 0.0010660886764526367
+    },
+    {
+      "seed": 137,
+      "prediction_counts": [
+        3,
+        1,
+        5
+      ],
+      "true_3Y_correct": 0,
+      "n_below_gap_001": 9,
+      "median_gap": 0.00038623809814453125
+    },
+    {
+      "seed": 2026,
+      "prediction_counts": [
+        4,
+        1,
+        4
+      ],
+      "true_3Y_correct": 1,
+      "n_below_gap_001": 9,
+      "median_gap": 0.0009736418724060059
+    }
+  ],
+  "replay_verification": [
+    {
+      "seed": 42,
+      "grade": "YZ",
+      "same_predictions": 3,
+      "max_abs_validation_pair_delta": 0.0,
+      "max_abs_validation_class_mean_delta": 0.0,
+      "source_weights_sha256": "ba8ff69cbb92e3a0ea0647a2a6e2ca929cb4556b817744972305d1488c5b3211",
+      "replay_model": "deepmid_replays/seed42/YZ.weights.h5",
+      "replay_weights_sha256": "ba8ff69cbb92e3a0ea0647a2a6e2ca929cb4556b817744972305d1488c5b3211",
+      "replay_reference_sha256": "851f5d75ad932b55c6ca6ae770eedd6d895117b00f2402b961fcba7c90ab8010",
+      "max_optimizer_steps": 300
+    },
+    {
+      "seed": 42,
+      "grade": "MD",
+      "same_predictions": 3,
+      "max_abs_validation_pair_delta": 0.0,
+      "max_abs_validation_class_mean_delta": 0.0,
+      "source_weights_sha256": "c9526b7c1f839e47486a6b9f061dc106f780a36462b0a9deabdd5de020f233fb",
+      "replay_model": "deepmid_replays/seed42/MD.weights.h5",
+      "replay_weights_sha256": "c9526b7c1f839e47486a6b9f061dc106f780a36462b0a9deabdd5de020f233fb",
+      "replay_reference_sha256": "b9ac42999826c5b617340c4a0f246f284cef6628c69f74ee8c1166405d919733",
+      "max_optimizer_steps": 300
+    },
+    {
+      "seed": 42,
+      "grade": "SM",
+      "same_predictions": 3,
+      "max_abs_validation_pair_delta": 0.0,
+      "max_abs_validation_class_mean_delta": 0.0,
+      "source_weights_sha256": "e0a94d7d06f28f626f089f6dc8bd5082811a441a5d87f49a776ef65e289f349d",
+      "replay_model": "deepmid_replays/seed42/SM.weights.h5",
+      "replay_weights_sha256": "e0a94d7d06f28f626f089f6dc8bd5082811a441a5d87f49a776ef65e289f349d",
+      "replay_reference_sha256": "18dbd795491eff604db488e834b16d74f2c9140bc6ccd31ab79277cf16d242bb",
+      "max_optimizer_steps": 300
+    },
+    {
+      "seed": 137,
+      "grade": "YZ",
+      "same_predictions": 3,
+      "max_abs_validation_pair_delta": 0.0,
+      "max_abs_validation_class_mean_delta": 0.0,
+      "source_weights_sha256": "cb5a4570d0460ce5f891a6f713c24d0d38387ec77e3e2d9b4cca7a5e8a94dc4f",
+      "replay_model": "deepmid_replays/seed137/YZ.weights.h5",
+      "replay_weights_sha256": "cb5a4570d0460ce5f891a6f713c24d0d38387ec77e3e2d9b4cca7a5e8a94dc4f",
+      "replay_reference_sha256": "851f5d75ad932b55c6ca6ae770eedd6d895117b00f2402b961fcba7c90ab8010",
+      "max_optimizer_steps": 300
+    },
+    {
+      "seed": 137,
+      "grade": "MD",
+      "same_predictions": 3,
+      "max_abs_validation_pair_delta": 0.0,
+      "max_abs_validation_class_mean_delta": 0.0,
+      "source_weights_sha256": "a3df89f890f4c4861d5ecab226b768511ae4477019b2e07ed60399502a58ac57",
+      "replay_model": "deepmid_replays/seed137/MD.weights.h5",
+      "replay_weights_sha256": "a3df89f890f4c4861d5ecab226b768511ae4477019b2e07ed60399502a58ac57",
+      "replay_reference_sha256": "b9ac42999826c5b617340c4a0f246f284cef6628c69f74ee8c1166405d919733",
+      "max_optimizer_steps": 300
+    },
+    {
+      "seed": 137,
+      "grade": "SM",
+      "same_predictions": 3,
+      "max_abs_validation_pair_delta": 0.0,
+      "max_abs_validation_class_mean_delta": 0.0,
+      "source_weights_sha256": "2f07c52a3cc65ec334338699bfa3fa559919975e83256652cc384c51b9eba422",
+      "replay_model": "deepmid_replays/seed137/SM.weights.h5",
+      "replay_weights_sha256": "2f07c52a3cc65ec334338699bfa3fa559919975e83256652cc384c51b9eba422",
+      "replay_reference_sha256": "18dbd795491eff604db488e834b16d74f2c9140bc6ccd31ab79277cf16d242bb",
+      "max_optimizer_steps": 300
+    },
+    {
+      "seed": 2026,
+      "grade": "YZ",
+      "same_predictions": 3,
+      "max_abs_validation_pair_delta": 0.0,
+      "max_abs_validation_class_mean_delta": 0.0,
+      "source_weights_sha256": "0864cde75c7fc730cadc7e7222ad61a221229632d32d600e0dd2f5586ad1d940",
+      "replay_model": "deepmid_replays/seed2026/YZ.weights.h5",
+      "replay_weights_sha256": "0864cde75c7fc730cadc7e7222ad61a221229632d32d600e0dd2f5586ad1d940",
+      "replay_reference_sha256": "851f5d75ad932b55c6ca6ae770eedd6d895117b00f2402b961fcba7c90ab8010",
+      "max_optimizer_steps": 300
+    },
+    {
+      "seed": 2026,
+      "grade": "MD",
+      "same_predictions": 3,
+      "max_abs_validation_pair_delta": 0.0,
+      "max_abs_validation_class_mean_delta": 0.0,
+      "source_weights_sha256": "7b81ef73a8a67399003f0e2e7e0587f62979d6326f6d73f459013b75ac898aff",
+      "replay_model": "deepmid_replays/seed2026/MD.weights.h5",
+      "replay_weights_sha256": "7b81ef73a8a67399003f0e2e7e0587f62979d6326f6d73f459013b75ac898aff",
+      "replay_reference_sha256": "b9ac42999826c5b617340c4a0f246f284cef6628c69f74ee8c1166405d919733",
+      "max_optimizer_steps": 300
+    },
+    {
+      "seed": 2026,
+      "grade": "SM",
+      "same_predictions": 3,
+      "max_abs_validation_pair_delta": 0.0,
+      "max_abs_validation_class_mean_delta": 0.0,
+      "source_weights_sha256": "90e007a4778714f53b52a276e8746408d42041032eb85f039d12722c2a57dc5e",
+      "replay_model": "deepmid_replays/seed2026/SM.weights.h5",
+      "replay_weights_sha256": "90e007a4778714f53b52a276e8746408d42041032eb85f039d12722c2a57dc5e",
+      "replay_reference_sha256": "18dbd795491eff604db488e834b16d74f2c9140bc6ccd31ab79277cf16d242bb",
+      "max_optimizer_steps": 300
+    }
+  ],
+  "loss_summary": [
+    {
+      "seed": 42,
+      "grade": "YZ",
+      "first30_mean": 0.6916661156548395,
+      "last30_mean": 0.6905877007378473,
+      "all_batches_mean": 0.6927574327256943,
+      "step300_keras_reported_loss": 0.6927574276924133,
+      "loss_tracker_count": 1800.0
+    },
+    {
+      "seed": 42,
+      "grade": "MD",
+      "first30_mean": 0.6899529774983724,
+      "last30_mean": 0.6539767795138888,
+      "all_batches_mean": 0.6821063910590278,
+      "step300_keras_reported_loss": 0.6821063756942749,
+      "loss_tracker_count": 1800.0
+    },
+    {
+      "seed": 42,
+      "grade": "SM",
+      "first30_mean": 0.689798058403863,
+      "last30_mean": 0.6914265950520834,
+      "all_batches_mean": 0.6928667534722222,
+      "step300_keras_reported_loss": 0.6928667426109314,
+      "loss_tracker_count": 1800.0
+    },
+    {
+      "seed": 137,
+      "grade": "YZ",
+      "first30_mean": 0.6933502197265625,
+      "last30_mean": 0.6932712131076388,
+      "all_batches_mean": 0.6937636311848958,
+      "step300_keras_reported_loss": 0.6937636137008667,
+      "loss_tracker_count": 1800.0
+    },
+    {
+      "seed": 137,
+      "grade": "MD",
+      "first30_mean": 0.6928955078125001,
+      "last30_mean": 0.6875372992621526,
+      "all_batches_mean": 0.691936509874132,
+      "step300_keras_reported_loss": 0.6919364929199219,
+      "loss_tracker_count": 1800.0
+    },
+    {
+      "seed": 137,
+      "grade": "SM",
+      "first30_mean": 0.693146218193902,
+      "last30_mean": 0.6954800075954858,
+      "all_batches_mean": 0.6933477105034723,
+      "step300_keras_reported_loss": 0.693347692489624,
+      "loss_tracker_count": 1800.0
+    },
+    {
+      "seed": 2026,
+      "grade": "YZ",
+      "first30_mean": 0.6954877641465929,
+      "last30_mean": 0.6945441351996527,
+      "all_batches_mean": 0.6937969292534721,
+      "step300_keras_reported_loss": 0.6937969326972961,
+      "loss_tracker_count": 1800.0
+    },
+    {
+      "seed": 2026,
+      "grade": "MD",
+      "first30_mean": 0.694483142428928,
+      "last30_mean": 0.6707438151041668,
+      "all_batches_mean": 0.6878729926215277,
+      "step300_keras_reported_loss": 0.6878730058670044,
+      "loss_tracker_count": 1800.0
+    },
+    {
+      "seed": 2026,
+      "grade": "SM",
+      "first30_mean": 0.6948899163140191,
+      "last30_mean": 0.6925835503472224,
+      "all_batches_mean": 0.6934575059678819,
+      "step300_keras_reported_loss": 0.6934574842453003,
+      "loss_tracker_count": 1800.0
+    }
+  ]
+}

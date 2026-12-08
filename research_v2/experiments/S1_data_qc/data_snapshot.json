@@ -1,0 +1,525 @@
+{
+  "experiment_id": "S1_data_qc",
+  "frozen_at": "2026-12-06T16:58:17+08:00",
+  "code_commit": "8231ff8957d95c7e85bcfd100944e3977b2c0585",
+  "git_worktree_status": [
+    " M DeepMID_TeaAge.py",
+    " M README.md",
+    "?? audit_tea_age_samples.py",
+    "?? grouped_tea_age.py",
+    "?? research_v2/",
+    "?? result/tea_age_adjacent_tuning/",
+    "?? result/tea_age_augmentation_ablation/",
+    "?? result/tea_age_augmented_spectral_baseline/",
+    "?? result/tea_age_browser_robustness/",
+    "?? result/tea_age_diagnosis/",
+    "?? result/tea_age_dual_round1/",
+    "?? result/tea_age_grouped/",
+    "?? result/tea_age_grouped_augmentation/",
+    "?? result/tea_age_grouped_steps_20261205/",
+    "?? result/tea_age_paired_solvents/",
+    "?? result/tea_age_prediction_blend/",
+    "?? result/tea_age_reference_library/",
+    "?? result/tea_age_review_binary_v1/",
+    "?? run_adjacent_year_tuning.py",
+    "?? run_augmented_grouped.py",
+    "?? run_augmented_spectral_baseline.py",
+    "?? run_grouped_training_trend.py",
+    "?? run_paired_solvents.py",
+    "?? run_prediction_blend.py",
+    "?? run_reference_library.py",
+    "?? sample_audit/",
+    "?? tea_age_audit_reports.py",
+    "?? tea_age_cohort.py",
+    "?? tea_age_dual.py",
+    "?? tea_age_metadata.py",
+    "?? tea_age_route_a.cjs",
+    "?? tea_age_split_audit.py"
+  ],
+  "code_files": [
+    {
+      "path": "DeepMID-main/airPLS.py",
+      "bytes": 5112,
+      "sha256": "a356b443ffcb6e9097afe380688bbdc94b3283f1d1a8987879843b1ac4caa705"
+    },
+    {
+      "path": "DeepMID-main/analyze_samples.py",
+      "bytes": 12844,
+      "sha256": "fa1e6f4acd24d395a944912ad7b2e8b7dfa8bdff3760285ea8b8976168caed02"
+    },
+    {
+      "path": "DeepMID-main/audit_tea_age_samples.py",
+      "bytes": 18968,
+      "sha256": "ce7aa569b149799747496c2b372f9284ecfb006edd9166488e9e843c03e4385a"
+    },
+    {
+      "path": "DeepMID-main/augment.py",
+      "bytes": 5252,
+      "sha256": "d01b00834f823e9cd9a642ba819b5e8b63e36c626ac39e241303d64143d4a36a"
+    },
+    {
+      "path": "DeepMID-main/check_tf.py",
+      "bytes": 829,
+      "sha256": "a35741ca24de0febcfb8d2b8e6844bdfd64ac6d0f18b8b14ce9dc21010733341"
+    },
+    {
+      "path": "DeepMID-main/cleanup_scattered.py",
+      "bytes": 2545,
+      "sha256": "57797e4e45f337c98cbe40d46e156a5759ff2535c979f23f2aecd5ae72a53017"
+    },
+    {
+      "path": "DeepMID-main/cleanup_structure.py",
+      "bytes": 2815,
+      "sha256": "ec40d84ebbfc20ada5cdb0fac990a1ca9ab9c5cfca9134bde3fe1bf7bdef9575"
+    },
+    {
+      "path": "DeepMID-main/DeepMID.py",
+      "bytes": 13444,
+      "sha256": "0ad996a9f1c8b14b16f17d661364f01f85c236af1f3ebc2df727bc9dfb8b5ab9"
+    },
+    {
+      "path": "DeepMID-main/DeepMID_Ori.py",
+      "bytes": 12036,
+      "sha256": "4c4f278940c8ed77208380734dc4644b8bf08aad04e97384eaae593452e775cc"
+    },
+    {
+      "path": "DeepMID-main/DeepMID_TeaAge.py",
+      "bytes": 39176,
+      "sha256": "3f224e98c261962f68cc6fcde47cf5bcd4512c01b1ed73f26e20346d21520950"
+    },
+    {
+      "path": "DeepMID-main/DeepMID_TeaAge_DMSO.py",
+      "bytes": 39816,
+      "sha256": "45dfba3e5ea1124d5d56ca73e865bdf6d791e3f49119c45aee134b79949408d4"
+    },
+    {
+      "path": "DeepMID-main/generate_mappings.py",
+      "bytes": 3218,
+      "sha256": "b5fa4251a743afcda4a2b60048a3a78eb99efaa5014c755b8a4cf01ab74181b5"
+    },
+    {
+      "path": "DeepMID-main/grouped_tea_age.py",
+      "bytes": 12168,
+      "sha256": "703cf2b781071dc8aacd0fccfb5de1f1890e0d47efc43f1bc8ac9593664ae008"
+    },
+    {
+      "path": "DeepMID-main/integrity_check.py",
+      "bytes": 7401,
+      "sha256": "207155e9e3b77e4ceac48a1fc379131804c64757de84e0a7c15ef964bbca9430"
+    },
+    {
+      "path": "DeepMID-main/manual_integrity_check.py",
+      "bytes": 5402,
+      "sha256": "7face56b64bd6607556207d3f26969aa03c5967625dde444a87b14d59743bfa8"
+    },
+    {
+      "path": "DeepMID-main/readBruker.py",
+      "bytes": 2478,
+      "sha256": "92b7e482ea2cc1e7cec12de47f417de1bade44e93d29fcd9dc3d208d3c659765"
+    },
+    {
+      "path": "DeepMID-main/run_adjacent_year_tuning.py",
+      "bytes": 5798,
+      "sha256": "0d6895bdea2baaffbcde4132f34351b633f19521ebb71f426036d13bde564ff2"
+    },
+    {
+      "path": "DeepMID-main/run_augmented_grouped.py",
+      "bytes": 9385,
+      "sha256": "07f406da79b505fe435dfe440c823e818d67b41585403ff6bca0937f8e2527fb"
+    },
+    {
+      "path": "DeepMID-main/run_augmented_spectral_baseline.py",
+      "bytes": 8622,
+      "sha256": "d34be1bc98a5dee776de59523db2f8e594b567dc84938b0d6791fe2fbfe3c1d8"
+    },
+    {
+      "path": "DeepMID-main/run_grouped_training_trend.py",
+      "bytes": 5703,
+      "sha256": "8ecf8526626d6b6e2c09f0bd5e3df090c0abb8a178d5591be222358dc390c835"
+    },
+    {
+      "path": "DeepMID-main/run_paired_solvents.py",
+      "bytes": 9437,
+      "sha256": "f2de89418150c5cca9b025da4f1b9e164484a094dea69710d3664643efe5ff40"
+    },
+    {
+      "path": "DeepMID-main/run_prediction_blend.py",
+      "bytes": 5201,
+      "sha256": "2a0db7972a8bfb350d5d046e83c60e6be6893239ad742256fad29950966dd5b6"
+    },
+    {
+      "path": "DeepMID-main/run_reference_library.py",
+      "bytes": 7644,
+      "sha256": "caead4119e290f1eae75345fc41005dd1542e43a085c5039706a1406b606008c"
+    },
+    {
+      "path": "DeepMID-main/tea_age_audit_reports.py",
+      "bytes": 18052,
+      "sha256": "929c6b55c4521765c784c707b009e30d77023c208abd209b4792fb662981875e"
+    },
+    {
+      "path": "DeepMID-main/tea_age_cohort.py",
+      "bytes": 6067,
+      "sha256": "75e444715d2e9b477e11b6c1e3297077e845792d108fe4807cfca518a9f3ca7a"
+    },
+    {
+      "path": "DeepMID-main/tea_age_dual.py",
+      "bytes": 16500,
+      "sha256": "bbc5a1d28471146ef1b35da8065868f73707bfeca86fa73031313932afd9c8cf"
+    },
+    {
+      "path": "DeepMID-main/tea_age_metadata.py",
+      "bytes": 9492,
+      "sha256": "6f778ad90305d6b45e156ba5e29a478356d461fd8413882124e89b0b65a38eec"
+    },
+    {
+      "path": "DeepMID-main/tea_age_split_audit.py",
+      "bytes": 9176,
+      "sha256": "e3dd6df761369c573eaf8c3792716257885862e7bef5d90eea52e852133beaf0"
+    },
+    {
+      "path": "DeepMID-main/white_tea_year.py",
+      "bytes": 9766,
+      "sha256": "1bd57e9a5f6024572d273cb97a6e5551af053d217b1db32c3d5cf86fa0ea08c1"
+    },
+    {
+      "path": "DeepMID-main/tea_age_route_a.cjs",
+      "bytes": 1447,
+      "sha256": "5259b8cf6d1112d4ab304b66cf0131d231247d28b9e8772090d90409de626f39"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/freeze_inputs.py",
+      "bytes": 13154,
+      "sha256": "d3ec5b84f326fa4c4e78023a2805f63bfbb85b7956f218c45610a684a300912e"
+    }
+  ],
+  "input_files": [
+    {
+      "path": "DeepMID-main/model/tea_age/holdout_dirs.json",
+      "bytes": 6305,
+      "sha256": "323a241ea512442bc4e1fca7d164b9df37799bb1ee40e92e57ae593ac3d468e7"
+    },
+    {
+      "path": "DeepMID-main/model/tea_age_DMSO/holdout_dirs.json",
+      "bytes": 3818,
+      "sha256": "9aee3f637471ee92d905a7231d2eafe9c4312afa571534bb4668c10e823b7cfc"
+    },
+    {
+      "path": "DeepMID-main/research_v2/00_PROJECT_ASSESSMENT.md",
+      "bytes": 5724,
+      "sha256": "df9f6ea3617cccc6d7f68f210cc0228fb16f205c492371a4173eef3b3d720e1b"
+    },
+    {
+      "path": "DeepMID-main/research_v2/01_DATA_ASSESSMENT.md",
+      "bytes": 6412,
+      "sha256": "053fdd806efb7ec1a381f966865d06d79e7601488c32bf6045294ed6671a1a26"
+    },
+    {
+      "path": "DeepMID-main/research_v2/02_HISTORICAL_EXPERIMENT_REVIEW.md",
+      "bytes": 7424,
+      "sha256": "2d105a391bac849e859a3a4207318a5d35b0def96def64d17ea60fe3439e592b"
+    },
+    {
+      "path": "DeepMID-main/research_v2/03_RESEARCH_ROADMAP.md",
+      "bytes": 3180,
+      "sha256": "00fd363e020f559538219b46b91ac2015f164c677838ea84fd36bf651ffb9609"
+    },
+    {
+      "path": "DeepMID-main/research_v2/04_EXPERIMENT_DESIGN.md",
+      "bytes": 15341,
+      "sha256": "b611a82060d0985d7a42fd8b06a7017e3b77a1412811220f87a41c3118be29a0"
+    },
+    {
+      "path": "DeepMID-main/research_v2/05_PRIORITY_AND_SCHEDULE.md",
+      "bytes": 4914,
+      "sha256": "14dc60fdbff2138970a18d9f1cb5b4a6a86882f251006651b7999baeb545b03b"
+    },
+    {
+      "path": "DeepMID-main/research_v2/06_RISK_AND_DECISION.md",
+      "bytes": 4818,
+      "sha256": "2dbb4aa6ccd48d291010a6c0ff7658b92e91b3be3ef08b2158467c36f83fcba4"
+    },
+    {
+      "path": "DeepMID-main/research_v2/README.md",
+      "bytes": 2679,
+      "sha256": "3bfe4b8374aa047bb4fe376b2fa22933c6926aaad0676cff03deb652cd18a0a2"
+    },
+    {
+      "path": "DeepMID-main/result/tea_age_dual_round1/holdout/evaluation.json",
+      "bytes": 2033,
+      "sha256": "4b37d8b4053c93257c01e6a654a0a1909db99da26f1b9be9eb8a27d5ba21e362"
+    },
+    {
+      "path": "DeepMID-main/result/tea_age_dual_round1/models/development_samples.csv",
+      "bytes": 1000,
+      "sha256": "34e04ab5d98eca147f3e7d65c06564d2779182a7679f488ce5a44d7660ee1dd4"
+    },
+    {
+      "path": "DeepMID-main/sample_audit/d2o_primary_manifest.csv",
+      "bytes": 28518,
+      "sha256": "11de862ddfcdccfc0bf418cfb55c360745f982fd2e952391fad4078604c80cd7"
+    },
+    {
+      "path": "DeepMID-main/sample_audit/data_leakage_check.md",
+      "bytes": 4106,
+      "sha256": "e65610c5e20a3144f1a9f5229feaa6578fb39f5e854843b6bdd13cec38b83401"
+    },
+    {
+      "path": "DeepMID-main/sample_audit/dmso_comparison_manifest.csv",
+      "bytes": 15585,
+      "sha256": "bd5e963f23dda7e7ab455663378f761e78429ee4c2d193c7878b23b69f7a6558"
+    },
+    {
+      "path": "DeepMID-main/sample_audit/historical_leakage_details.csv",
+      "bytes": 39362,
+      "sha256": "2aac51f6242b527b9c7cdae2a1c7673f2daca09eae2f551b3a2b491f456e05ad"
+    },
+    {
+      "path": "DeepMID-main/sample_audit/historical_split_membership.csv",
+      "bytes": 515063,
+      "sha256": "1edcbfd39dfebd28a6a5e8c2545db72cc6fcce9085a828b4af0d7b2f9d563138"
+    },
+    {
+      "path": "DeepMID-main/sample_audit/historical_split_summary.csv",
+      "bytes": 2563,
+      "sha256": "1e2344336922e618f4bed366bce83c8ef0234920bb397e56112b6c902613e64b"
+    },
+    {
+      "path": "DeepMID-main/sample_audit/repeated_measurements.csv",
+      "bytes": 1118,
+      "sha256": "d6acf5ccf89670108f62239ef93c21409c1a82764f2ab1a886450f0d2c057411"
+    },
+    {
+      "path": "DeepMID-main/sample_audit/sample_audit_counts.csv",
+      "bytes": 2742,
+      "sha256": "d704cb361ac8cf56574be2dac875d9f533795730399de250bbdfa037472cf96c"
+    },
+    {
+      "path": "DeepMID-main/sample_audit/sample_audit_report.md",
+      "bytes": 9435,
+      "sha256": "29ecef34d462b9f0856790473a8ebeb8f4357ce8ce95c2cca41debc71c32f451"
+    },
+    {
+      "path": "DeepMID-main/sample_audit/sample_classification_rules.md",
+      "bytes": 7308,
+      "sha256": "6813e9cbd0d80fc9a09050c735891223fd3aff59c55bef26febf48caa2c33804"
+    },
+    {
+      "path": "DeepMID-main/sample_audit/sample_distribution_report.csv",
+      "bytes": 496,
+      "sha256": "b665f32d980a0b8db5e236592251ea0c5d4bdacb82dfa7f4cb1424e4d36d5d47"
+    },
+    {
+      "path": "DeepMID-main/sample_audit/sample_identity_mapping.csv",
+      "bytes": 153667,
+      "sha256": "c4e57a50550a1d0795d857db14f1db433cf5ba3a03b87dc7c76e81a6445d71fc"
+    },
+    {
+      "path": "DeepMID-main/sample_audit/sample_metadata_master.csv",
+      "bytes": 351248,
+      "sha256": "2277fa5f49f1e6482bfb2664737fcaa629028ca37984d8b07b84962904d8d4aa"
+    },
+    {
+      "path": "DeepMID-main/sample_audit/sample_register.csv",
+      "bytes": 7912,
+      "sha256": "84c7a7732bbe21afa5797914f1e7c8d8e7eb428d031d9604745dd6c703f75c37"
+    },
+    {
+      "path": "DeepMID-main/sample_audit/spectrum_directory_lineage.csv",
+      "bytes": 324787,
+      "sha256": "46ee5a4c7e2b0bd951404df1ad5751167c59700a0f09e8a8a63893c98ab07fb8"
+    },
+    {
+      "path": "DeepMID-main/sample_audit/spectrum_file_inventory.csv",
+      "bytes": 3089319,
+      "sha256": "218bb8a5759dfe0b091a98d56edbfb5d3f907564e6d345ec37c32f8ee5949172"
+    },
+    {
+      "path": "DeepMID-main/sample_audit/unresolved_samples.csv",
+      "bytes": 74503,
+      "sha256": "ff83cc51d633e9cc2e77d70faa0956bbea1ba0a984eba731d477d2fe31bbc81e"
+    },
+    {
+      "path": "DeepMID-main/白茶FID-大创/白茶样品信息-黄彪0608.xlsx",
+      "bytes": 34296,
+      "sha256": "abe77a30359e85e962ac65845702aa2ca06a6cddddead966d2db09c8fd4a9f9d"
+    },
+    {
+      "path": "DeepMID-main/白茶FID-大创/谱图样品信息.docx",
+      "bytes": 166162,
+      "sha256": "6c362312444adf161ad400529761915bf45656baf4282371fce1b8a88e143335"
+    },
+    {
+      "path": "deliverables/tea_age_web_samples/样本索引与留出答案.csv",
+      "bytes": 6631,
+      "sha256": "d6b8f89dc1b504d91210ce7803d30ef56bd590be60e6fd4e7bc707d1c1356bed"
+    }
+  ],
+  "manifest_checks": {
+    "D2O": {
+      "path": "DeepMID-main/sample_audit/d2o_primary_manifest.csv",
+      "bytes": 28518,
+      "sha256": "11de862ddfcdccfc0bf418cfb55c360745f982fd2e952391fad4078604c80cd7",
+      "expected_sha256": "11de862ddfcdccfc0bf418cfb55c360745f982fd2e952391fad4078604c80cd7"
+    },
+    "DMSO": {
+      "path": "DeepMID-main/sample_audit/dmso_comparison_manifest.csv",
+      "bytes": 15585,
+      "sha256": "bd5e963f23dda7e7ab455663378f761e78429ee4c2d193c7878b23b69f7a6558",
+      "expected_sha256": "bd5e963f23dda7e7ab455663378f761e78429ee4c2d193c7878b23b69f7a6558"
+    }
+  },
+  "provenance_files": [
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/provenance/blind_id_key.csv",
+      "bytes": 42052,
+      "sha256": "fc425668c69038dc196cefae263a536c34f8794e6bd68375de26ed89badf469b"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/provenance/d2o_primary_manifest.csv",
+      "bytes": 28518,
+      "sha256": "11de862ddfcdccfc0bf418cfb55c360745f982fd2e952391fad4078604c80cd7"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/provenance/dmso_comparison_manifest.csv",
+      "bytes": 15585,
+      "sha256": "bd5e963f23dda7e7ab455663378f761e78429ee4c2d193c7878b23b69f7a6558"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/provenance/registered_identities.csv",
+      "bytes": 7912,
+      "sha256": "84c7a7732bbe21afa5797914f1e7c8d8e7eb428d031d9604745dd6c703f75c37"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/provenance/source_trace.csv",
+      "bytes": 311271,
+      "sha256": "afcaa4366209ae026e9dfe82d7b94f9c7d286c0d5c52eaf0b4111abffb5c533f"
+    }
+  ],
+  "registration_count": 54,
+  "confirmed_identity_count": 53,
+  "acquisitions": 275,
+  "source_parse_counts": {
+    "excluded_noncohort": 69,
+    "identified": 192,
+    "identity_conflict": 13,
+    "solvent_conflict": 1
+  },
+  "manifest_spectra": {
+    "D2O": 100,
+    "DMSO": 57
+  },
+  "manifest_identities": {
+    "D2O": 52,
+    "DMSO": 35
+  },
+  "fixed_membership": {
+    "train": [
+      "MD_DY_1Y_FZ",
+      "MD_DY_3Y_FD",
+      "MD_DY_7Y_FZ",
+      "MD_GF_1Y_FZ",
+      "MD_GF_3Y_FZ",
+      "MD_GF_7Y_FD",
+      "MD_GF_7Y_FZ",
+      "MD_TH_1Y_FZ",
+      "MD_TH_3Y_FD",
+      "SM_DY_3Y_FZ",
+      "SM_DY_7Y_FD",
+      "SM_DY_7Y_FZ",
+      "SM_GF_1Y_FD",
+      "SM_GF_3Y_FD",
+      "SM_GF_7Y_FD",
+      "SM_TH_1Y_FD",
+      "SM_TH_3Y_FZ",
+      "YZ_DY_1Y_FD",
+      "YZ_DY_1Y_FZ",
+      "YZ_DY_3Y_FD",
+      "YZ_DY_7Y_FZ",
+      "YZ_GF_3Y_FZ",
+      "YZ_GF_7Y_FZ",
+      "YZ_TH_1Y_FZ",
+      "YZ_TH_3Y_FD"
+    ],
+    "validation": [
+      "MD_DY_3Y_FZ",
+      "MD_GF_1Y_FD",
+      "MD_TH_7Y_FZ",
+      "SM_DY_3Y_FD",
+      "SM_TH_1Y_FZ",
+      "SM_TH_7Y_FD",
+      "YZ_DY_7Y_FD",
+      "YZ_GF_1Y_FZ",
+      "YZ_GF_3Y_FD"
+    ],
+    "test": [
+      "MD_DY_1Y_FD",
+      "MD_DY_7Y_FD",
+      "MD_GF_3Y_FD",
+      "MD_TH_1Y_FD",
+      "MD_TH_3Y_FZ",
+      "MD_TH_7Y_FD",
+      "SM_DY_1Y_FD",
+      "SM_GF_1Y_FZ",
+      "SM_GF_3Y_FZ",
+      "SM_GF_7Y_FZ",
+      "SM_TH_3Y_FD",
+      "SM_TH_7Y_FZ",
+      "YZ_DY_3Y_FZ",
+      "YZ_GF_1Y_FD",
+      "YZ_TH_1Y_FD",
+      "YZ_TH_3Y_FZ",
+      "YZ_TH_7Y_FD",
+      "YZ_TH_7Y_FZ"
+    ]
+  },
+  "intersections": {
+    "train/validation": {
+      "sample_id": [],
+      "sha256": [],
+      "raw_sha256": []
+    },
+    "train/test": {
+      "sample_id": [],
+      "sha256": [],
+      "raw_sha256": []
+    },
+    "validation/test": {
+      "sample_id": [],
+      "sha256": [],
+      "raw_sha256": []
+    }
+  },
+  "legacy_round1_dev_overlap": {
+    "train": 19,
+    "validation": 3
+  },
+  "legacy_round1_test_exact_match": true,
+  "duplicate_source_payloads": {
+    "raw_sha256/86d40352dfa0f452cfb18335748fa64ef7dac86485a599986a6d861fe31b92d7": [
+      "20220708/1",
+      "20220708/999"
+    ],
+    "spectrum_sha256/2b4406ece33feb6ecf8f84a42fb9c1d5f154a84e6dc841b3e8faf160f0f45206": [
+      "20220708/1",
+      "20220708/999"
+    ]
+  },
+  "quarantined_identity_conflicts": [
+    "20220922/17",
+    "20220922/18",
+    "20220922/19",
+    "20220922/20",
+    "20220922/32",
+    "20220922/33",
+    "20220922/34",
+    "20220922/35",
+    "20220922/36",
+    "20220922/37",
+    "20220922/38",
+    "20221024/26",
+    "20221024/30"
+  ],
+  "file_hash_scope": "All canonical acqus, primary procs, fid/ser, 1r/2rr, available primary 1i and titles; identity and instrument trace in provenance/source_trace.csv",
+  "anonymity": "Separate mapping file. Computational review receives anonymous IDs, no age, brand, grade, role, or prediction."
+}

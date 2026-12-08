@@ -1,0 +1,12 @@
+2026-12-06T17:40:25+08:00 B5_seed2026 manifest=ef6cfd015b9dfe18caf425200ead8f5f2d580f77e6c865d2c6e6618d508d3856
+[GPU] None found, using CPU
+YZ train=8 val=3 eligible_positive=7 eligible_negative=21 steps=300 seed=2026
+YZ step 300: validation 1/3, macro AUC 0.4374
+YZ training and inference took 60.31s
+MD train=9 val=3 eligible_positive=9 eligible_negative=27 steps=300 seed=2026
+MD step 300: validation 3/3, macro AUC 0.6944
+MD training and inference took 25.68s
+SM train=8 val=3 eligible_positive=7 eligible_negative=21 steps=300 seed=2026
+SM step 300: validation 1/3, macro AUC 0.4385
+SM training and inference took 26.30s
+{'n': 9, 'correct': 5, 'accuracy': 0.5555555555555556, 'macro_f1': 0.5476190476190476, 'balanced_accuracy': 0.5555555555555555}

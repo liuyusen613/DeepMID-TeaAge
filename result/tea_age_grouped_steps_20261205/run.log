@@ -1,0 +1,18 @@
+Failed to find real location of D:\python\python.exe
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796441050.358344   23824 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796441055.514229   23824 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[GPU] None found, using CPU
+Python: D:\python\python.exe; TensorFlow: 2.21.0; seed: 42
+Train samples: 34; test samples: 18; test pairs: 45
+WARNING:tensorflow:From D:\python\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+I0000 00:00:1796441084.308402   23824 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+100-step maximum score difference vs. original run: 0.00000001
+ 100 steps | same 0/9 | cross 36/36 | balanced 50.00% | AUC 0.5154
+ 300 steps | same 6/9 | cross 10/36 | balanced 47.22% | AUC 0.5185
+ 600 steps | same 3/9 | cross 24/36 | balanced 50.00% | AUC 0.4938
+1000 steps | same 5/9 | cross 24/36 | balanced 61.11% | AUC 0.5802

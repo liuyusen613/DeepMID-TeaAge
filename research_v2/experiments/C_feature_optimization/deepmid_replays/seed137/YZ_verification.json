@@ -1,0 +1,12 @@
+{
+  "seed": 137,
+  "grade": "YZ",
+  "same_predictions": 3,
+  "max_abs_validation_pair_delta": 0.0,
+  "max_abs_validation_class_mean_delta": 0.0,
+  "source_weights_sha256": "cb5a4570d0460ce5f891a6f713c24d0d38387ec77e3e2d9b4cca7a5e8a94dc4f",
+  "replay_model": "deepmid_replays/seed137/YZ.weights.h5",
+  "replay_weights_sha256": "cb5a4570d0460ce5f891a6f713c24d0d38387ec77e3e2d9b4cca7a5e8a94dc4f",
+  "replay_reference_sha256": "851f5d75ad932b55c6ca6ae770eedd6d895117b00f2402b961fcba7c90ab8010",
+  "max_optimizer_steps": 300
+}

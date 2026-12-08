@@ -1,0 +1,10 @@
+﻿cell,registered,primary_ids,primary_scans,dmso_ids,dmso_scans,development_ids,train_ids,validation_ids,test_ids
+YZ/1Y,6,6,12,4,8,4,3,1,2
+YZ/3Y,6,6,12,4,5,4,3,1,2
+YZ/7Y,6,5,10,3,4,3,2,1,2
+MD/1Y,6,6,11,4,6,4,3,1,2
+MD/3Y,6,6,12,4,7,4,3,1,2
+MD/7Y,6,6,9,4,7,4,3,1,2
+SM/1Y,6,5,10,4,5,3,2,1,2
+SM/3Y,6,6,12,4,6,4,3,1,2
+SM/7Y,6,6,12,4,9,4,3,1,2

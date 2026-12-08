@@ -1,0 +1,227 @@
+{
+  "frozen_inputs_intact": true,
+  "canonical_sources_intact": true,
+  "analysis_code": [
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/check_splits.py",
+      "bytes": 5536,
+      "sha256": "6e80c047e0f89935c76f4d2d593aaadce840301e9035c2f9a8f784ac379b8700"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/freeze_inputs.py",
+      "bytes": 13154,
+      "sha256": "d3ec5b84f326fa4c4e78023a2805f63bfbb85b7956f218c45610a684a300912e"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/report_s1.py",
+      "bytes": 20083,
+      "sha256": "e9f7fd0b4232cb12d55f87038bc0ceb6819a5c5f67558791809211c244273a10"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/spectral_qc.py",
+      "bytes": 23013,
+      "sha256": "4857fc75f154a05ce9dadc8d28ae5c578c67dc4b77fa3f8184251e9d94795bf0"
+    }
+  ],
+  "versions": {
+    "python": "3.13.2",
+    "numpy": "2.3.1",
+    "scipy": "1.16.1",
+    "matplotlib": "3.10.3",
+    "sklearn": "1.8.0"
+  },
+  "outputs": [
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/acquisition_processing_parameters.csv",
+      "bytes": 24647,
+      "sha256": "fda6cdce03d670a93eba9c7473ee12e2d1d1fc2ba804277c73ff5da4aa90600e"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/blind_qc_curves.npz",
+      "bytes": 12628523,
+      "sha256": "63c72324f16a27487f20ad5c2c47ea00a389504b126c5c42b88b89dd66fa02fb"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/check_splits.py",
+      "bytes": 5536,
+      "sha256": "6e80c047e0f89935c76f4d2d593aaadce840301e9035c2f9a8f784ac379b8700"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/data_snapshot.json",
+      "bytes": 17733,
+      "sha256": "ec15aa6f0da90b72808c5d9fec1aa365c5b4c83021e30cea4fd7856de4c92017"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/domain_comparability.md",
+      "bytes": 3766,
+      "sha256": "312e4d1ae0a4120a8ea3574d8213fe89e27802d75d6635897ad899a141abda89"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/flagged_pairs.csv",
+      "bytes": 14520,
+      "sha256": "a1bc4439646908e02f6075553f4c0620ae8d5869f55726de09638fb39cb82dbf"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/freeze_inputs.py",
+      "bytes": 13154,
+      "sha256": "d3ec5b84f326fa4c4e78023a2805f63bfbb85b7956f218c45610a684a300912e"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/identity_conflicts.md",
+      "bytes": 4005,
+      "sha256": "104eb27e1b33b1f930976f121997acdc206591d866e7c976fdfca25e59ea7967"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/nmr_processing_notes.md",
+      "bytes": 6931,
+      "sha256": "b19512e19418f73c58956ada77440e8428b19e655789b5ce346773990e2f3d8d"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/qc_decisions.csv",
+      "bytes": 63642,
+      "sha256": "9f92b6645404fa25e6ba540040eee5eae18f6bd1055fa7d4b9901bfd075d766b"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/qc_domain_thresholds.csv",
+      "bytes": 565,
+      "sha256": "572f9b631bc48ba9cdbe9d124c71e0c7ed58b84fd836aa050cb2187035a20bf3"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/qc_pairs.csv",
+      "bytes": 27120,
+      "sha256": "355aedd64e84609357fbe0eeca2369b9846440e071e7ed12a46714e9a821f497"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/qc_protocol.json",
+      "bytes": 1183,
+      "sha256": "3aab7ef3d20eed66b73ef1c06c0382e87c4b583c4c6b598d059b1c848b138d08"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/qc_spectra.csv",
+      "bytes": 95970,
+      "sha256": "9e269babd54077cae48b6d09de91d8e620da3b26760459ae6c20902f9a3f51fb"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/report_s1.py",
+      "bytes": 20083,
+      "sha256": "e9f7fd0b4232cb12d55f87038bc0ceb6819a5c5f67558791809211c244273a10"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/S1_REPORT.md",
+      "bytes": 6283,
+      "sha256": "60a1e89935adcf356ab8f7a396a003bbb0c349ca16f0e29ad0cafcefa58b334d"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/sample_distribution.csv",
+      "bytes": 349,
+      "sha256": "9260f8684427dc403f1e2328e0c2d8fdb27d8044b21335de826e525b495079b3"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/spectral_qc.py",
+      "bytes": 23013,
+      "sha256": "4857fc75f154a05ce9dadc8d28ae5c578c67dc4b77fa3f8184251e9d94795bf0"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/split_check.json",
+      "bytes": 61732,
+      "sha256": "e928d12c1531a3f32dcf50ee389cb779cfbae4f16d5b40150fa6aec37ab5884c"
+    }
+  ],
+  "figures": [
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/figures/blind_spectra_01.png",
+      "bytes": 209680,
+      "sha256": "2b555c1e9cd6ce836210d86cc7e00c955b0a43f7431b597db3535f2daaf9d77a"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/figures/blind_spectra_02.png",
+      "bytes": 226284,
+      "sha256": "19525cd063479b53d00f7432b22f44db9b571e58836ed34cb990894ac4bc623a"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/figures/blind_spectra_03.png",
+      "bytes": 241890,
+      "sha256": "7b82c1fa3102080d4fdd149a10a290853b4c7b51e812a96f0b46ad7cb0d3abe3"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/figures/blind_spectra_04.png",
+      "bytes": 235422,
+      "sha256": "733e3238cf2406446406292661caa48095bf90534551de3b13e51e4c789a139b"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/figures/blind_spectra_05.png",
+      "bytes": 220337,
+      "sha256": "46a303d1549dd5923d5d7b9f135ab1cab5100d171694932ed5f9737f43fc5039"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/figures/blind_spectra_06.png",
+      "bytes": 205853,
+      "sha256": "d26e6504e58918ddf7723e15e149ab6598c029afecf9e843e0e3e7a971b77a38"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/figures/blind_spectra_07.png",
+      "bytes": 224562,
+      "sha256": "aaabd8772d91a50ce2b66aba5210acdf68598abe898a4b05a0ff9eb4959d1eae"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/figures/blind_spectra_08.png",
+      "bytes": 224681,
+      "sha256": "1030228080c6fdbb481b071b09481b03b0f417044f5ff9e425453f2adbb12cab"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/figures/blind_spectra_09.png",
+      "bytes": 216782,
+      "sha256": "9833482e78ce0346d39184c2e936e86f6ac8c8fa27ef1f93409d496f68dd9235"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/figures/blind_spectra_10.png",
+      "bytes": 211012,
+      "sha256": "24c21d8e484709faaf68a08f9dd402754cc51e64ae752d05707f88d529930984"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/figures/flagged_phase_detail_01.png",
+      "bytes": 394408,
+      "sha256": "e6ec5ff87fbef0e05b817df7fd992e7563e6523c2d075d9f179b511456d34b75"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/figures/flagged_phase_detail_02.png",
+      "bytes": 377070,
+      "sha256": "b9bbdcb4c15716e21b8ed6eaf0ad08cf19ae95e2c324c432245dba1e1ca1d668"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/figures/flagged_phase_detail_03.png",
+      "bytes": 388742,
+      "sha256": "bd7daa59c7c182dedb8bc7b78435f96714f63a7436ff8c2a07b6f4b541ec2bce"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/figures/flagged_phase_detail_04.png",
+      "bytes": 309674,
+      "sha256": "a04c1f2fc71d506bbf2b91bbfe13d7289a19c75ab44d48ae2e01cc3ce24af831"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/figures/replicate_domain_distributions.png",
+      "bytes": 260018,
+      "sha256": "672666d4655b0ba1a93f2d5a1885435ec01de3e72b23a78108d370c3e0aa5ee0"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/figures/technical_pairs_01.png",
+      "bytes": 274985,
+      "sha256": "36b051525fc25bf5027770989112c2c9e1414d2cafba5350e37238e2be9ead79"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/figures/technical_pairs_02.png",
+      "bytes": 297917,
+      "sha256": "731f202c6a32335028845df1693d03c7b3b1a7ac08a888bdd4c8acaafde2277c"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/figures/technical_pairs_03.png",
+      "bytes": 258100,
+      "sha256": "b6a80225d9ee0ed42399e8f30a9c93cb3dd1573b3aea62cb5ce47778f2273820"
+    },
+    {
+      "path": "DeepMID-main/research_v2/experiments/S1_data_qc/figures/technical_pairs_04.png",
+      "bytes": 276372,
+      "sha256": "ac36aff76a0920c21776d34f3273e8dbf48fcab175c7051819ea2f845603d615"
+    }
+  ]
+}

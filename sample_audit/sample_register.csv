@@ -1,0 +1,55 @@
+﻿sample_id,tea_type,brand,age_year,storage_location,shipment_batch,register_number,label_source,register_name,expected_replicates,split,observed_experiments,d2o_primary_spectra,d2o_replicate_ids,dmso_comparison_spectra,dmso_replicate_ids
+MD_DY_1Y_FD,MD,DY,1,FD,6月2日送样,4,白茶样品信息-黄彪0608.xlsx#Sheet1!A6:B6,福鼎库大延牡丹1年,2,test,4,2,1 | 2,0,
+MD_DY_1Y_FZ,MD,DY,1,FZ,6月2日送样,13,白茶样品信息-黄彪0608.xlsx#Sheet1!A15:B15,福州库大延牡丹1年,2,train,3,2,1 | 2,1,
+MD_DY_3Y_FD,MD,DY,3,FD,6月2日送样,5,白茶样品信息-黄彪0608.xlsx#Sheet1!A7:B7,福鼎库大延牡丹3年,2,train,2,2,1 | 2,0,
+MD_DY_3Y_FZ,MD,DY,3,FZ,6月2日送样,14,白茶样品信息-黄彪0608.xlsx#Sheet1!A16:B16,福州库大延牡丹3年,2,validation,3,2,1 | 2,1,
+MD_DY_7Y_FD,MD,DY,7,FD,6月2日送样,6,白茶样品信息-黄彪0608.xlsx#Sheet1!A8:B8,福鼎库大延牡丹7年,2,test,2,1,2,0,
+MD_DY_7Y_FZ,MD,DY,7,FZ,6月2日送样,15,白茶样品信息-黄彪0608.xlsx#Sheet1!A17:B17,福州库大延牡丹7年,2,train,4,1,2,2,2
+MD_GF_1Y_FD,MD,GF,1,FD,5月25日寄样,4,白茶样品信息-黄彪0608.xlsx#Sheet1!E6:F6,福鼎库广福白牡丹1年,2,validation,1,1,1,0,
+MD_GF_1Y_FZ,MD,GF,1,FZ,5月25日寄样,13,白茶样品信息-黄彪0608.xlsx#Sheet1!E15:F15,福州库广福白牡丹1年,2,train,4,2,1 | 2,2,2
+MD_GF_3Y_FD,MD,GF,3,FD,5月25日寄样,5,白茶样品信息-黄彪0608.xlsx#Sheet1!E7:F7,福鼎库广福白牡丹3年,2,test,4,2,1 | 2,0,
+MD_GF_3Y_FZ,MD,GF,3,FZ,5月25日寄样,14,白茶样品信息-黄彪0608.xlsx#Sheet1!E16:F16,福州库广福白牡丹3年,2,train,4,2,1 | 2,2,2
+MD_GF_7Y_FD,MD,GF,7,FD,5月25日寄样,6,白茶样品信息-黄彪0608.xlsx#Sheet1!E8:F8,福鼎库广福白牡丹7年,2,train,1,1,1,0,
+MD_GF_7Y_FZ,MD,GF,7,FZ,5月25日寄样,15,白茶样品信息-黄彪0608.xlsx#Sheet1!E17:F17,福州库广福白牡丹7年,2,train,6,2,1 | 2,1,
+MD_TH_1Y_FD,MD,TH,1,FD,6月2日送样,22,白茶样品信息-黄彪0608.xlsx#Sheet1!A24:B24,福鼎库天湖白牡丹1年,2,test,4,2,1 | 2,2,1 | 2
+MD_TH_1Y_FZ,MD,TH,1,FZ,6月2日送样,31,白茶样品信息-黄彪0608.xlsx#Sheet1!A33:B33,福州库天湖白牡丹1年,2,train,4,2,1 | 2,1,
+MD_TH_3Y_FD,MD,TH,3,FD,6月2日送样,23,白茶样品信息-黄彪0608.xlsx#Sheet1!A25:B25,福鼎库天湖白牡丹3年,2,train,4,2,1 | 2,2,1 | 2
+MD_TH_3Y_FZ,MD,TH,3,FZ,6月2日送样,32,白茶样品信息-黄彪0608.xlsx#Sheet1!A34:B34,福州库天湖白牡丹3年,2,test,4,2,1 | 2,2,2
+MD_TH_7Y_FD,MD,TH,7,FD,6月2日送样,24,白茶样品信息-黄彪0608.xlsx#Sheet1!A26:B26,福鼎库天湖白牡丹7年,2,test,4,2,1 | 2,2,1 | 2
+MD_TH_7Y_FZ,MD,TH,7,FZ,6月2日送样,33,白茶样品信息-黄彪0608.xlsx#Sheet1!A35:B35,福州库天湖白牡丹7年,2,validation,4,2,1 | 2,2,2
+SM_DY_1Y_FD,SM,DY,1,FD,6月2日送样,7,白茶样品信息-黄彪0608.xlsx#Sheet1!A9:B9,福鼎库大延寿眉1年,2,test,3,2,1 | 2,1,1
+SM_DY_1Y_FZ,SM,DY,1,FZ,6月2日送样,16,白茶样品信息-黄彪0608.xlsx#Sheet1!A18:B18,福州库大延寿眉1年,2,train,3,0,,1,
+SM_DY_3Y_FD,SM,DY,3,FD,6月2日送样,8,白茶样品信息-黄彪0608.xlsx#Sheet1!A10:B10,福鼎库大延寿眉3年,2,validation,7,2,1 | 2,0,
+SM_DY_3Y_FZ,SM,DY,3,FZ,6月2日送样,17,白茶样品信息-黄彪0608.xlsx#Sheet1!A19:B19,福州库大延寿眉3年,2,train,3,2,1 | 2,1,
+SM_DY_7Y_FD,SM,DY,7,FD,6月2日送样,9,白茶样品信息-黄彪0608.xlsx#Sheet1!A11:B11,福鼎库大延寿眉7年,2,train,2,2,1 | 2,0,
+SM_DY_7Y_FZ,SM,DY,7,FZ,6月2日送样,18,白茶样品信息-黄彪0608.xlsx#Sheet1!A20:B20,福州库大延寿眉7年,2,train,4,2,1 | 2,2,2
+SM_GF_1Y_FD,SM,GF,1,FD,5月25日寄样,7,白茶样品信息-黄彪0608.xlsx#Sheet1!E9:F9,福鼎库广福寿眉1年,2,train,2,2,1 | 2,0,
+SM_GF_1Y_FZ,SM,GF,1,FZ,5月25日寄样,16,白茶样品信息-黄彪0608.xlsx#Sheet1!E18:F18,福州库广福寿眉1年,2,test,4,2,1 | 2,2,2
+SM_GF_3Y_FD,SM,GF,3,FD,5月25日寄样,8,白茶样品信息-黄彪0608.xlsx#Sheet1!E10:F10,福鼎库广福寿眉3年,2,train,2,2,1 | 2,0,
+SM_GF_3Y_FZ,SM,GF,3,FZ,5月25日寄样,17,白茶样品信息-黄彪0608.xlsx#Sheet1!E19:F19,福州库广福寿眉3年,2,test,4,2,1 | 2,2,2
+SM_GF_7Y_FD,SM,GF,7,FD,5月25日寄样,9,白茶样品信息-黄彪0608.xlsx#Sheet1!E11:F11,福鼎库广福寿眉7年,2,train,2,2,1 | 2,0,
+SM_GF_7Y_FZ,SM,GF,7,FZ,5月25日寄样,18,白茶样品信息-黄彪0608.xlsx#Sheet1!E20:F20,福州库广福寿眉7年,2,test,4,2,1 | 2,2,2
+SM_TH_1Y_FD,SM,TH,1,FD,6月2日送样,25,白茶样品信息-黄彪0608.xlsx#Sheet1!A27:B27,福鼎库天湖寿眉1年,2,train,4,2,1 | 2,0,
+SM_TH_1Y_FZ,SM,TH,1,FZ,6月2日送样,34,白茶样品信息-黄彪0608.xlsx#Sheet1!A36:B36,福州库天湖寿眉1年,2,validation,3,2,1 | 2,1,
+SM_TH_3Y_FD,SM,TH,3,FD,6月2日送样,26,白茶样品信息-黄彪0608.xlsx#Sheet1!A28:B28,福鼎库天湖寿眉3年,2,test,4,2,1 | 2,2,1 | 2
+SM_TH_3Y_FZ,SM,TH,3,FZ,6月2日送样,35,白茶样品信息-黄彪0608.xlsx#Sheet1!A37:B37,福州库天湖寿眉3年,2,train,3,2,1 | 2,1,
+SM_TH_7Y_FD,SM,TH,7,FD,6月2日送样,27,白茶样品信息-黄彪0608.xlsx#Sheet1!A29:B29,福鼎库天湖寿眉7年,2,validation,5,2,1 | 2,3,1 | 2
+SM_TH_7Y_FZ,SM,TH,7,FZ,6月2日送样,36,白茶样品信息-黄彪0608.xlsx#Sheet1!A38:B38,福州库天湖寿眉7年,2,test,4,2,1 | 2,2,2
+YZ_DY_1Y_FD,YZ,DY,1,FD,6月2日送样,1,白茶样品信息-黄彪0608.xlsx#Sheet1!A3:B3,福鼎库大延白毫银针1年,2,train,2,2,1 | 2,0,
+YZ_DY_1Y_FZ,YZ,DY,1,FZ,6月2日送样,10,白茶样品信息-黄彪0608.xlsx#Sheet1!A12:B12,福州库大延白毫银针1年,2,train,4,2,1 | 2,2,2
+YZ_DY_3Y_FD,YZ,DY,3,FD,6月2日送样,2,白茶样品信息-黄彪0608.xlsx#Sheet1!A4:B4,福鼎库大延白毫银针3年,2,train,2,2,1 | 2,0,
+YZ_DY_3Y_FZ,YZ,DY,3,FZ,6月2日送样,11,白茶样品信息-黄彪0608.xlsx#Sheet1!A13:B13,福州库大延白毫银针3年,2,test,3,2,1 | 2,1,
+YZ_DY_7Y_FD,YZ,DY,7,FD,6月2日送样,3,白茶样品信息-黄彪0608.xlsx#Sheet1!A5:B5,福鼎库大延白毫银针7年,2,validation,2,2,1 | 2,0,
+YZ_DY_7Y_FZ,YZ,DY,7,FZ,6月2日送样,12,白茶样品信息-黄彪0608.xlsx#Sheet1!A14:B14,福州库大延白毫银针7年,2,train,3,2,1 | 2,1,
+YZ_GF_1Y_FD,YZ,GF,1,FD,5月25日寄样,1,白茶样品信息-黄彪0608.xlsx#Sheet1!E3:F3,福鼎库广福白毫银针1年,2,test,9,2,1 | 2,2,1 | 2
+YZ_GF_1Y_FZ,YZ,GF,1,FZ,5月25日寄样,10,白茶样品信息-黄彪0608.xlsx#Sheet1!E12:F12,福州库广福白毫银针1年,2,validation,4,2,1 | 2,2,2
+YZ_GF_3Y_FD,YZ,GF,3,FD,5月25日寄样,2,白茶样品信息-黄彪0608.xlsx#Sheet1!E4:F4,福鼎库广福白毫银针3年,2,validation,15,2,1 | 2,1,1
+YZ_GF_3Y_FZ,YZ,GF,3,FZ,5月25日寄样,11,白茶样品信息-黄彪0608.xlsx#Sheet1!E13:F13,福州库广福白毫银针3年,2,train,4,2,1 | 2,2,2
+YZ_GF_7Y_FD,YZ,GF,7,FD,5月25日寄样,3,白茶样品信息-黄彪0608.xlsx#Sheet1!E5:F5,福鼎库广福白毫银针7年,2,train,0,0,,0,
+YZ_GF_7Y_FZ,YZ,GF,7,FZ,5月25日寄样,12,白茶样品信息-黄彪0608.xlsx#Sheet1!E14:F14,福州库广福白毫银针7年,2,train,4,2,1 | 2,2,2
+YZ_TH_1Y_FD,YZ,TH,1,FD,6月2日送样,19,白茶样品信息-黄彪0608.xlsx#Sheet1!A21:B21,福鼎库天湖白毫银针1年,2,test,2,2,1 | 2,0,
+YZ_TH_1Y_FZ,YZ,TH,1,FZ,6月2日送样,28,白茶样品信息-黄彪0608.xlsx#Sheet1!A30:B30,福州库天湖白毫银针1年,2,train,4,2,1 | 2,2,2
+YZ_TH_3Y_FD,YZ,TH,3,FD,6月2日送样,20,白茶样品信息-黄彪0608.xlsx#Sheet1!A22:B22,福鼎库天湖白毫银针3年,2,train,2,2,1 | 2,0,
+YZ_TH_3Y_FZ,YZ,TH,3,FZ,6月2日送样,29,白茶样品信息-黄彪0608.xlsx#Sheet1!A31:B31,福州库天湖白毫银针3年,2,test,3,2,1 | 2,1,
+YZ_TH_7Y_FD,YZ,TH,7,FD,6月2日送样,21,白茶样品信息-黄彪0608.xlsx#Sheet1!A23:B23,福鼎库天湖白毫银针7年,2,test,2,2,1 | 2,0,
+YZ_TH_7Y_FZ,YZ,TH,7,FZ,6月2日送样,30,白茶样品信息-黄彪0608.xlsx#Sheet1!A32:B32,福州库天湖白毫银针7年,2,test,3,2,1 | 2,1,

@@ -1,0 +1,20 @@
+{
+  "model_runs": 9,
+  "primary_validation_predictions": 45,
+  "historical_test_predictions": 0,
+  "prior_s1_artifacts_unchanged": true,
+  "report_script_sha256": "4e773502a25b5cdda6a30da827aec93c495325bd3dda3cba30f177506f953111",
+  "outputs": {
+    "DATASET_SUMMARY.md": "1dfc732dc614430317ac8f2c3e78eaddc5090a4bf6ecf04d9233d84fd6af1a74",
+    "BASELINE_REPORT.md": "312abd03de5a39d6c9d528bbd0e19ead097d2d0310c0a741cd3dc70ed877db93",
+    "model_comparison.csv": "48cb5a8b42b0246a153a583af8fd0abf33790f120a4a09484028cc1ceec31064",
+    "predictions_by_sample.csv": "38bd4eede116852a25caa1980b6d548c240d6e7d7c3e6f509cdcd01850c81635",
+    "class_recall.csv": "5fa0d6cbb6f6a93fbcc2ee414197262d8040d628e437ff688d01b9655022f474",
+    "misclassification_directions.csv": "01f9d361ffef383cb4b30fa423946a9989a5aadc6bc54fd02d291f9227007b3c",
+    "experiment_registry.csv": "81474461cce2d50280b25c9b726211ef4f488bcc734ce1192755ef57e03f961f",
+    "dataset_manifest.csv": "c12b83d73c90e3935a1692d0c46b2edb0abc3deb07a5ed1528fb724db29042e3",
+    "development_manifest.csv": "ef6cfd015b9dfe18caf425200ead8f5f2d580f77e6c865d2c6e6618d508d3856",
+    "model_stability.csv": "17e7a696734208eb9dc024a50b6adb2dd559349e5b835fbbb97aa7d72e520579",
+    "confusion_matrices/overview.png": "de293991ad775dad3a3ee1128217a778fdfce750670be170c5b514470cfe7af4"
+  }
+}

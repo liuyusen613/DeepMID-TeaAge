@@ -1,0 +1,235 @@
+{
+  "format": "deepmid-tea-age-dual-v1",
+  "solvent": "D2O",
+  "nucleus": "1H",
+  "input_points": 8192,
+  "preprocessing": "d2o-grid-baseline-v1",
+  "tensorflow": "2.5.0",
+  "project_split": true,
+  "split_seed": 42,
+  "training_seed": 42,
+  "checkpoints": [
+    100,
+    300,
+    600
+  ],
+  "selected_steps": {
+    "YZ": 100,
+    "MD": 300,
+    "SM": 600
+  },
+  "augmentation": true,
+  "selection": "Validation age correct, then mean pair AUC, then earliest step",
+  "references": {
+    "YZ": [
+      {
+        "sample_id": "YZ_DY_1Y_FZ",
+        "year": "1Y"
+      },
+      {
+        "sample_id": "YZ_DY_3Y_FD",
+        "year": "3Y"
+      },
+      {
+        "sample_id": "YZ_DY_7Y_FD",
+        "year": "7Y"
+      },
+      {
+        "sample_id": "YZ_GF_1Y_FZ",
+        "year": "1Y"
+      },
+      {
+        "sample_id": "YZ_GF_3Y_FD",
+        "year": "3Y"
+      },
+      {
+        "sample_id": "YZ_GF_3Y_FZ",
+        "year": "3Y"
+      },
+      {
+        "sample_id": "YZ_GF_7Y_FZ",
+        "year": "7Y"
+      },
+      {
+        "sample_id": "YZ_TH_1Y_FZ",
+        "year": "1Y"
+      }
+    ],
+    "MD": [
+      {
+        "sample_id": "MD_DY_1Y_FZ",
+        "year": "1Y"
+      },
+      {
+        "sample_id": "MD_DY_3Y_FD",
+        "year": "3Y"
+      },
+      {
+        "sample_id": "MD_DY_7Y_FZ",
+        "year": "7Y"
+      },
+      {
+        "sample_id": "MD_GF_1Y_FZ",
+        "year": "1Y"
+      },
+      {
+        "sample_id": "MD_GF_3Y_FZ",
+        "year": "3Y"
+      },
+      {
+        "sample_id": "MD_GF_7Y_FD",
+        "year": "7Y"
+      },
+      {
+        "sample_id": "MD_GF_7Y_FZ",
+        "year": "7Y"
+      },
+      {
+        "sample_id": "MD_TH_1Y_FZ",
+        "year": "1Y"
+      },
+      {
+        "sample_id": "MD_TH_3Y_FD",
+        "year": "3Y"
+      }
+    ],
+    "SM": [
+      {
+        "sample_id": "SM_DY_3Y_FD",
+        "year": "3Y"
+      },
+      {
+        "sample_id": "SM_DY_3Y_FZ",
+        "year": "3Y"
+      },
+      {
+        "sample_id": "SM_DY_7Y_FZ",
+        "year": "7Y"
+      },
+      {
+        "sample_id": "SM_GF_7Y_FD",
+        "year": "7Y"
+      },
+      {
+        "sample_id": "SM_TH_1Y_FD",
+        "year": "1Y"
+      },
+      {
+        "sample_id": "SM_TH_1Y_FZ",
+        "year": "1Y"
+      },
+      {
+        "sample_id": "SM_TH_3Y_FZ",
+        "year": "3Y"
+      },
+      {
+        "sample_id": "SM_TH_7Y_FD",
+        "year": "7Y"
+      }
+    ]
+  },
+  "development_hashes": {
+    "MD_DY_1Y_FZ": [
+      "ac63960578c8aa81aa1af3f1c41f8703b75d38b602a85fb4efc4572fa1b650a7"
+    ],
+    "MD_DY_3Y_FD": [
+      "08eda95b60472a93ff08f33f72b3cd7100870786bc9701086556a84cfd2a5b13"
+    ],
+    "MD_DY_3Y_FZ": [
+      "38a93df454d026e89c4e935f28d83f09e0aafd76448b2aebc8d86493cfb25d3a"
+    ],
+    "MD_DY_7Y_FZ": [
+      "88e4986b26c7e9590385007a8dc1312064eb9ed558c5e0dcd0088c6fc1cd8b0b"
+    ],
+    "MD_GF_1Y_FD": [
+      "66854818704eefa574266fc135b63f71f292c3a352b4098a43830dd1e52d7e07"
+    ],
+    "MD_GF_1Y_FZ": [
+      "e79d1cfa3574787a1b0b89ecd26d80e8d0816adad118096b4603558a10caabfe"
+    ],
+    "MD_GF_3Y_FZ": [
+      "597342009098c837f7b32dba79179370e1a885aab4a60880350d62d480546e19"
+    ],
+    "MD_GF_7Y_FD": [
+      "a7ff16ec74d9acd5fb299f7280832c6837b23eb1b1e774dbfa15aad22466918d"
+    ],
+    "MD_GF_7Y_FZ": [
+      "69acd2b85582d64daf2e407955e1a22a74d3ad14778441e26d3a9ef972b477c8"
+    ],
+    "MD_TH_1Y_FZ": [
+      "89b6d50b614453b064b0919a3b38d0afe1d7803eb3a4ba349e1b468c39e41255"
+    ],
+    "MD_TH_3Y_FD": [
+      "09f7003761f17f308ae3f9a4dfb1bbf2e3c44689c4d118dda83e6c40c44f483e"
+    ],
+    "MD_TH_7Y_FZ": [
+      "85773e0ffde5ae3909307a63a5db2d2897dce042ec787db80ecb872bb054728d"
+    ],
+    "SM_DY_3Y_FD": [
+      "6664e0ea7f6da1e14e48d7b4b134a91792252929034bfa9221fb981258df4b4e"
+    ],
+    "SM_DY_3Y_FZ": [
+      "2a4831b281789190709919ed195c64b844c603d0030c09bc1f042bab86a1414b"
+    ],
+    "SM_DY_7Y_FD": [
+      "09a8a854cbbd06d6ba6d6042a7d36907561be69803b8d320cee27e4b10e4bc67"
+    ],
+    "SM_DY_7Y_FZ": [
+      "aae6b204d7d2bfc446cdea65080b1271b0eedb402d56687786d5360f003d2c85"
+    ],
+    "SM_GF_1Y_FD": [
+      "6e0ca4f12d80de9c7746caab8d93e180966eb6fd6765de7256b89535a5fe94fc"
+    ],
+    "SM_GF_3Y_FD": [
+      "424714641a7b0ab9241280b80775f42b8cf977812d9c664d8cd5e79a0d9d07eb"
+    ],
+    "SM_GF_7Y_FD": [
+      "780483540e3afffa87da9d14bc2b4d44d15a3db013edda793f97b54ead474a81"
+    ],
+    "SM_TH_1Y_FD": [
+      "e4a3b7f644194ada4afedeab0000551145a5097e2d3f9ec4167232b624e85952"
+    ],
+    "SM_TH_1Y_FZ": [
+      "c9407fdb3910c09da6ec3438aae938dfbcae9f8d4df8f6de118a3024371cbc03"
+    ],
+    "SM_TH_3Y_FZ": [
+      "ba01022654f80805ae207130104d85ea1a77e6927ccdbe0ef280a77febe7d2f0"
+    ],
+    "SM_TH_7Y_FD": [
+      "378b1441cbd8b824aba8192fe26cc9e8a67e9908d7d9f16b727b37588a08dcd2"
+    ],
+    "YZ_DY_1Y_FD": [
+      "eb412f63a5f65aa925f3086c4e5da4b692d848ad9ccb9b5d671c96f8af4b4cb2"
+    ],
+    "YZ_DY_1Y_FZ": [
+      "8d45ce711af75969356da911890a27ff248cf0133e33ca148467a2f64dc9e1e7"
+    ],
+    "YZ_DY_3Y_FD": [
+      "5fb8943a0fd699edfa62b963a997027398180b01a8158ecc4bae501d99b6b37b"
+    ],
+    "YZ_DY_7Y_FD": [
+      "a7a9703b9ae2c3e3f81eda37449b9d54b62deddbdd5ce5811fbcfee810776a30"
+    ],
+    "YZ_DY_7Y_FZ": [
+      "be7af5777bd4b9d5ea2f67ed3bec45eb4fe2c093e69e6ace14fb3eb60114b7d3"
+    ],
+    "YZ_GF_1Y_FZ": [
+      "59d8b5582258aee9341b69b80a43d9447a130c92f742ab3136a0be39f2eba7e2"
+    ],
+    "YZ_GF_3Y_FD": [
+      "691f13d64a98d56110d353ac064c04f7b6df7bb168bc9cccbf4dc7f6cfde770b"
+    ],
+    "YZ_GF_3Y_FZ": [
+      "3c0a8513f2b65df7f9139f335a7ec8c84d2769dca4c9fa1b650ddb44a56dc0e2"
+    ],
+    "YZ_GF_7Y_FZ": [
+      "d98234cdcee338af29dcbde7726390e6f5df68ff62d78c92309fec3b07c01972"
+    ],
+    "YZ_TH_1Y_FZ": [
+      "08f00aaa49e3bc01eb57c57bddc9b65e5014d8d170aafeb41f171a613fa88608"
+    ],
+    "YZ_TH_3Y_FD": [
+      "ec6e106bf93535a6401ca7fd7a2a784df3f311df34e68933198298720ccbb84a"
+    ]
+  }
+}

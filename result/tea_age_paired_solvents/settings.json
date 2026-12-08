@@ -1,0 +1,31 @@
+{
+  "seed": 42,
+  "spectral_bins": 64,
+  "logistic_C": 0.03,
+  "threshold": 0.5,
+  "masks_ppm": {
+    "D2O": [
+      [
+        4.5,
+        5.1
+      ]
+    ],
+    "DMSO": [
+      [
+        2.35,
+        2.65
+      ],
+      [
+        3.15,
+        3.55
+      ]
+    ]
+  },
+  "fusion": "equal mean of same-year scores",
+  "matched_samples": 34,
+  "primary_train": 21,
+  "primary_holdout": 13,
+  "numbered_splits": "Eight repeated grade/year-balanced sample splits; no fitting on evaluation samples in each fold.",
+  "d2o_spectra": 67,
+  "dmso_spectra": 54
+}

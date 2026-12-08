@@ -1,0 +1,76 @@
+{
+  "experiment_id": "C3_B5_loss_replay",
+  "source_commit": "8231ff8957d95c7e85bcfd100944e3977b2c0585",
+  "dataset_manifest_sha256": "c12b83d73c90e3935a1692d0c46b2edb0abc3deb07a5ed1528fb724db29042e3",
+  "development_manifest_sha256": "ef6cfd015b9dfe18caf425200ead8f5f2d580f77e6c865d2c6e6618d508d3856",
+  "development_cache_sha256": "643cbdfb27d3a3024261e07d37dea48a59160a8b9a1cd7ec2cf193a5f113f75d",
+  "train_ids": [
+    "MD_DY_1Y_FZ",
+    "MD_DY_3Y_FD",
+    "MD_DY_7Y_FZ",
+    "MD_GF_1Y_FZ",
+    "MD_GF_3Y_FZ",
+    "MD_GF_7Y_FD",
+    "MD_GF_7Y_FZ",
+    "MD_TH_1Y_FZ",
+    "MD_TH_3Y_FD",
+    "SM_DY_3Y_FZ",
+    "SM_DY_7Y_FD",
+    "SM_DY_7Y_FZ",
+    "SM_GF_1Y_FD",
+    "SM_GF_3Y_FD",
+    "SM_GF_7Y_FD",
+    "SM_TH_1Y_FD",
+    "SM_TH_3Y_FZ",
+    "YZ_DY_1Y_FD",
+    "YZ_DY_1Y_FZ",
+    "YZ_DY_3Y_FD",
+    "YZ_DY_7Y_FZ",
+    "YZ_GF_3Y_FZ",
+    "YZ_GF_7Y_FZ",
+    "YZ_TH_1Y_FZ",
+    "YZ_TH_3Y_FD"
+  ],
+  "validation_ids": [
+    "MD_DY_3Y_FZ",
+    "MD_GF_1Y_FD",
+    "MD_TH_7Y_FZ",
+    "SM_DY_3Y_FD",
+    "SM_TH_1Y_FZ",
+    "SM_TH_7Y_FD",
+    "YZ_DY_7Y_FD",
+    "YZ_GF_1Y_FZ",
+    "YZ_GF_3Y_FD"
+  ],
+  "historical_test_accessed": false,
+  "code_sha256": {
+    "replay_deepmid.py": "609fad9cbee434221943607a1a326d11f4425b168b77f5c1349b83e182261cbf",
+    "common.py": "5fd30ef5c46ee2c5c3eccf5d1e370eb7cc9d6569174324cf0be2f1f33344ea39",
+    "tea_age_dual.py": "bbc5a1d28471146ef1b35da8065868f73707bfeca86fa73031313932afd9c8cf",
+    "run_augmented_grouped.py": "07f406da79b505fe435dfe440c823e818d67b41585403ff6bca0937f8e2527fb",
+    "grouped_tea_age.py": "703cf2b781071dc8aacd0fccfb5de1f1890e0d47efc43f1bc8ac9593664ae008",
+    "DeepMID_TeaAge.py": "3f224e98c261962f68cc6fcde47cf5bcd4512c01b1ed73f26e20346d21520950"
+  },
+  "uses_validation": true,
+  "seeds": [
+    42,
+    137,
+    2026
+  ],
+  "steps": [
+    300
+  ],
+  "source_B": "B5",
+  "pair_perturbation": true,
+  "tensorflow": "2.21.0",
+  "visible_devices": [
+    "/physical_device:CPU:0"
+  ],
+  "environment": {
+    "TF_NUM_INTRAOP_THREADS": "4",
+    "TF_NUM_INTEROP_THREADS": "1",
+    "TF_DETERMINISTIC_OPS": "1",
+    "TF_ENABLE_ONEDNN_OPTS": ""
+  },
+  "audit_sha256": "c92c8247fbd73155595e683b721aa2ff12fb393fd6d98d52e00ad147892f6456"
+}

@@ -1,0 +1,12 @@
+{
+  "seed": 137,
+  "grade": "MD",
+  "same_predictions": 3,
+  "max_abs_validation_pair_delta": 0.0,
+  "max_abs_validation_class_mean_delta": 0.0,
+  "source_weights_sha256": "a3df89f890f4c4861d5ecab226b768511ae4477019b2e07ed60399502a58ac57",
+  "replay_model": "deepmid_replays/seed137/MD.weights.h5",
+  "replay_weights_sha256": "a3df89f890f4c4861d5ecab226b768511ae4477019b2e07ed60399502a58ac57",
+  "replay_reference_sha256": "b9ac42999826c5b617340c4a0f246f284cef6628c69f74ee8c1166405d919733",
+  "max_optimizer_steps": 300
+}

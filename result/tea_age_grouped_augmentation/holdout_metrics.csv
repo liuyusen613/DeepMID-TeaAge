@@ -1,0 +1,5 @@
+﻿stage,method,step,cutoff,auc,balanced,same_correct,same_total,cross_correct,cross_total
+holdout_at_0.5,averaged,600,0.5,0.49382716049382713,0.5,3,9,24,36
+holdout_at_validation_cutoff,averaged,600,0.5125097036361694,0.49382716049382713,0.5,0,9,36,36
+holdout_at_0.5,augmented,1500,0.5,0.6080246913580247,0.5138888888888888,7,9,9,36
+holdout_at_validation_cutoff,augmented,1500,0.4297086000442505,0.6080246913580247,0.5,9,9,0,36

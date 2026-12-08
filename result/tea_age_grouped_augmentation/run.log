@@ -1,0 +1,24 @@
+Failed to find real location of D:\python\python.exe
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796441778.780241   13492 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796441783.868941   13492 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[GPU] None found, using CPU
+{'historical_train_samples': 34, 'eligible_train_spectra': 65, 'development_samples': 18, 'development_spectra': 35, 'validation_samples': 16, 'holdout_samples': 18, 'checkpoints': (100, 300, 600, 1000, 1500), 'seed': 42, 'max_shift_ppm': 0.0087890625, 'noise_sd': [0.0003, 0.0012], 'selection': 'Highest internal validation ROC AUC; earliest step breaks ties.'}
+WARNING:tensorflow:From D:\python\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+I0000 00:00:1796441812.714243   13492 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+{'stage': 'validation', 'method': 'averaged', 'step': 100, 'cutoff': 0.5, 'auc': 0.48979591836734687, 'balanced': 0.5, 'same_correct': 0, 'same_total': 7, 'cross_correct': 28, 'cross_total': 28}
+{'stage': 'validation', 'method': 'averaged', 'step': 300, 'cutoff': 0.5, 'auc': 0.5714285714285714, 'balanced': 0.5, 'same_correct': 5, 'same_total': 7, 'cross_correct': 8, 'cross_total': 28}
+{'stage': 'validation', 'method': 'averaged', 'step': 600, 'cutoff': 0.5, 'auc': 0.6122448979591837, 'balanced': 0.6428571428571428, 'same_correct': 5, 'same_total': 7, 'cross_correct': 16, 'cross_total': 28}
+{'stage': 'validation', 'method': 'averaged', 'step': 1000, 'cutoff': 0.5, 'auc': 0.5816326530612245, 'balanced': 0.6607142857142857, 'same_correct': 7, 'same_total': 7, 'cross_correct': 9, 'cross_total': 28}
+{'stage': 'validation', 'method': 'averaged', 'step': 1500, 'cutoff': 0.5, 'auc': 0.5714285714285714, 'balanced': 0.625, 'same_correct': 7, 'same_total': 7, 'cross_correct': 7, 'cross_total': 28}
+{'stage': 'validation', 'method': 'augmented', 'step': 100, 'cutoff': 0.5, 'auc': 0.5051020408163265, 'balanced': 0.5178571428571429, 'same_correct': 7, 'same_total': 7, 'cross_correct': 1, 'cross_total': 28}
+{'stage': 'validation', 'method': 'augmented', 'step': 300, 'cutoff': 0.5, 'auc': 0.5357142857142857, 'balanced': 0.4642857142857143, 'same_correct': 4, 'same_total': 7, 'cross_correct': 10, 'cross_total': 28}
+{'stage': 'validation', 'method': 'augmented', 'step': 600, 'cutoff': 0.5, 'auc': 0.5306122448979591, 'balanced': 0.5535714285714286, 'same_correct': 4, 'same_total': 7, 'cross_correct': 15, 'cross_total': 28}
+{'stage': 'validation', 'method': 'augmented', 'step': 1000, 'cutoff': 0.5, 'auc': 0.5204081632653061, 'balanced': 0.4285714285714286, 'same_correct': 5, 'same_total': 7, 'cross_correct': 4, 'cross_total': 28}
+{'stage': 'validation', 'method': 'augmented', 'step': 1500, 'cutoff': 0.5, 'auc': 0.6428571428571428, 'balanced': 0.6071428571428572, 'same_correct': 2, 'same_total': 7, 'cross_correct': 26, 'cross_total': 28}
+[{'stage': 'holdout_at_0.5', 'method': 'averaged', 'step': 600, 'cutoff': 0.5, 'auc': 0.49382716049382713, 'balanced': 0.5, 'same_correct': 3, 'same_total': 9, 'cross_correct': 24, 'cross_total': 36}, {'stage': 'holdout_at_validation_cutoff', 'method': 'averaged', 'step': 600, 'cutoff': 0.5125097036361694, 'auc': 0.49382716049382713, 'balanced': 0.5, 'same_correct': 0, 'same_total': 9, 'cross_correct': 36, 'cross_total': 36}]
+[{'stage': 'holdout_at_0.5', 'method': 'augmented', 'step': 1500, 'cutoff': 0.5, 'auc': 0.6080246913580247, 'balanced': 0.5138888888888888, 'same_correct': 7, 'same_total': 9, 'cross_correct': 9, 'cross_total': 36}, {'stage': 'holdout_at_validation_cutoff', 'method': 'augmented', 'step': 1500, 'cutoff': 0.4297086000442505, 'auc': 0.6080246913580247, 'balanced': 0.5, 'same_correct': 9, 'same_total': 9, 'cross_correct': 0, 'cross_total': 36}]

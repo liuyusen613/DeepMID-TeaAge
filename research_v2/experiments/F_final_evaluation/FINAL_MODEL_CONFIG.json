@@ -1,0 +1,238 @@
+{
+  "frozen_at": "2026-12-06T19:01:58+08:00",
+  "model_id": "B1_seed42",
+  "status": "frozen_from_archived_models",
+  "training_performed_in_f": false,
+  "source_commit": "8231ff8957d95c7e85bcfd100944e3977b2c0585",
+  "current_head": "8231ff8957d95c7e85bcfd100944e3977b2c0585",
+  "source_worktree_snapshots": {
+    "tea_age_cohort.py": {
+      "snapshot": "source_snapshot/tea_age_cohort.py",
+      "sha256": "75e444715d2e9b477e11b6c1e3297077e845792d108fe4807cfca518a9f3ca7a"
+    },
+    "tea_age_metadata.py": {
+      "snapshot": "source_snapshot/tea_age_metadata.py",
+      "sha256": "6f778ad90305d6b45e156ba5e29a478356d461fd8413882124e89b0b65a38eec"
+    },
+    "research_v2/experiments/A_B_baseline/prepare_dataset.py": {
+      "snapshot": "source_snapshot/prepare_dataset.py",
+      "sha256": "f28c1f268c718ae1d76de087e1ab3662f96d16df1c9029539fbd81a683969d99"
+    },
+    "research_v2/experiments/A_B_baseline/run_baseline.py": {
+      "snapshot": "source_snapshot/run_baseline.py",
+      "sha256": "c1cbb5be2cd651627c0a4224850299560d01629b96b9984e9d6300fed31a9e84"
+    }
+  },
+  "source_b1_config_sha256": "0d6dcc07acbc5743f8a7e71050e120816d71e836a5f064fce770156bf7f5eb32",
+  "source_b1_result_sha256": "602c34ac18010ef4f0a6a7b0d56a14e2bbfff9db9c4668680d001e0ca044e465",
+  "original_software": {
+    "python": "3.13.2",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "numpy": "2.3.1",
+    "scipy": "1.16.1",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.5.3"
+  },
+  "verification_software": {
+    "python": "3.13.2",
+    "numpy": "2.3.1",
+    "scipy": "1.16.1",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.5.3",
+    "openpyxl": "3.1.5"
+  },
+  "data_sha256": {
+    "dataset_manifest_sha256": "c12b83d73c90e3935a1692d0c46b2edb0abc3deb07a5ed1528fb724db29042e3",
+    "development_manifest_sha256": "ef6cfd015b9dfe18caf425200ead8f5f2d580f77e6c865d2c6e6618d508d3856",
+    "development_cache_sha256": "643cbdfb27d3a3024261e07d37dea48a59160a8b9a1cd7ec2cf193a5f113f75d",
+    "data_version_sha256": "12d5cee437e7306db0933d0852a9075ab2d0a3897f2319a598272750a3d75706"
+  },
+  "development_inputs": {
+    "manifest": "research_v2/experiments/A_B_baseline/development_manifest.csv",
+    "cache": "research_v2/experiments/A_B_baseline/development_curves.npz"
+  },
+  "fixed_train_ids": [
+    "MD_DY_1Y_FZ",
+    "MD_DY_3Y_FD",
+    "MD_DY_7Y_FZ",
+    "MD_GF_1Y_FZ",
+    "MD_GF_3Y_FZ",
+    "MD_GF_7Y_FD",
+    "MD_GF_7Y_FZ",
+    "MD_TH_1Y_FZ",
+    "MD_TH_3Y_FD",
+    "SM_DY_3Y_FZ",
+    "SM_DY_7Y_FD",
+    "SM_DY_7Y_FZ",
+    "SM_GF_1Y_FD",
+    "SM_GF_3Y_FD",
+    "SM_GF_7Y_FD",
+    "SM_TH_1Y_FD",
+    "SM_TH_3Y_FZ",
+    "YZ_DY_1Y_FD",
+    "YZ_DY_1Y_FZ",
+    "YZ_DY_3Y_FD",
+    "YZ_DY_7Y_FZ",
+    "YZ_GF_3Y_FZ",
+    "YZ_GF_7Y_FZ",
+    "YZ_TH_1Y_FZ",
+    "YZ_TH_3Y_FD"
+  ],
+  "fixed_validation_ids": [
+    "MD_DY_3Y_FZ",
+    "MD_GF_1Y_FD",
+    "MD_TH_7Y_FZ",
+    "SM_DY_3Y_FD",
+    "SM_TH_1Y_FZ",
+    "SM_TH_7Y_FD",
+    "YZ_DY_7Y_FD",
+    "YZ_GF_1Y_FZ",
+    "YZ_GF_3Y_FD"
+  ],
+  "fit_population": "original 25 training identities only",
+  "input_spectra": "1D D2O noesygppr1d Bruker pdata/1/1r with paired procs from the frozen manifest",
+  "preprocessing": {
+    "alignment": false,
+    "interpolation_grid_ppm": [
+      0.5,
+      9.5
+    ],
+    "interpolation_points": 8193,
+    "modeled_grid_points": 8192,
+    "grid_step_ppm": 0.0010986328125,
+    "baseline_percentile": 10,
+    "baseline_window_points": 129,
+    "negative_values_clipped_to_zero": true,
+    "water_mask_ppm_closed": [
+      4.5,
+      5.1
+    ],
+    "normalize_each_scan_by_peak": true,
+    "replicate_aggregation": "equal mean per sample_id, then peak normalization"
+  },
+  "features": {
+    "bins": 64,
+    "points_per_bin": 128,
+    "bin_edges_ppm": [
+      0.5,
+      0.640625,
+      0.78125,
+      0.921875,
+      1.0625,
+      1.203125,
+      1.34375,
+      1.484375,
+      1.625,
+      1.765625,
+      1.90625,
+      2.046875,
+      2.1875,
+      2.328125,
+      2.46875,
+      2.609375,
+      2.75,
+      2.890625,
+      3.03125,
+      3.171875,
+      3.3125,
+      3.453125,
+      3.59375,
+      3.734375,
+      3.875,
+      4.015625,
+      4.15625,
+      4.296875,
+      4.4375,
+      4.578125,
+      4.71875,
+      4.859375,
+      5.0,
+      5.140625,
+      5.28125,
+      5.421875,
+      5.5625,
+      5.703125,
+      5.84375,
+      5.984375,
+      6.125,
+      6.265625,
+      6.40625,
+      6.546875,
+      6.6875,
+      6.828125,
+      6.96875,
+      7.109375,
+      7.25,
+      7.390625,
+      7.53125,
+      7.671875,
+      7.8125,
+      7.953125,
+      8.09375,
+      8.234375,
+      8.375,
+      8.515625,
+      8.65625,
+      8.796875,
+      8.9375,
+      9.078125,
+      9.21875,
+      9.359375,
+      9.5
+    ],
+    "intervals": "left closed, right open",
+    "representation": "sqrt(segment nonnegative intensity sum / sum across the 64 segments)"
+  },
+  "pipeline": [
+    "VarianceThreshold(0)",
+    "StandardScaler",
+    "SVC(kernel=linear,C=1,decision_function_shape=ovr,random_state=42)"
+  ],
+  "grade_models": {
+    "YZ": {
+      "path": "models/YZ.joblib",
+      "source": "research_v2/experiments/A_B_baseline/model_artifacts/B1_seed42/YZ.joblib",
+      "sha256": "937e9052ab015be4266ee64a5fdad753e7a0cabd773d1d4e8f729c69d2661977"
+    },
+    "MD": {
+      "path": "models/MD.joblib",
+      "source": "research_v2/experiments/A_B_baseline/model_artifacts/B1_seed42/MD.joblib",
+      "sha256": "2308c7bf91c2221d2f098aa3781658947019b89a7b5a40c1334f2c2338ba89d9"
+    },
+    "SM": {
+      "path": "models/SM.joblib",
+      "source": "research_v2/experiments/A_B_baseline/model_artifacts/B1_seed42/SM.joblib",
+      "sha256": "1e833aa26c07968e7c1775d33a50a8d09aa2f7d6ca1c5ed19f8b96c57078de40"
+    }
+  },
+  "fit_state_file": "FINAL_MODEL_PARAMETERS.json",
+  "num_models": 3,
+  "class_labels": [
+    "1Y",
+    "3Y",
+    "7Y"
+  ],
+  "verification": {
+    "n_development_validation_predictions": 9,
+    "max_score_delta_by_grade": {
+      "YZ": 0.0,
+      "MD": 0.0,
+      "SM": 0.0
+    },
+    "used_archived_models_only": true,
+    "metrics": {
+      "n": 9,
+      "correct": 7,
+      "accuracy": 0.7777777777777778,
+      "macro_f1": 0.7746031746031746,
+      "balanced_accuracy": 0.7777777777777777
+    }
+  },
+  "holdout": {
+    "n_identities": 18,
+    "n_spectra": 35,
+    "status": "blocked_for_independent_final_evaluation",
+    "audit_evidence": "HOLDOUT_AUDIT_EVIDENCE.json",
+    "evaluated": false
+  }
+}

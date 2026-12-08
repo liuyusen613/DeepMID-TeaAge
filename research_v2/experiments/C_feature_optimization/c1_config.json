@@ -1,0 +1,136 @@
+{
+  "experiment_id": "C1_svm128_seed42",
+  "source_commit": "8231ff8957d95c7e85bcfd100944e3977b2c0585",
+  "dataset_manifest_sha256": "c12b83d73c90e3935a1692d0c46b2edb0abc3deb07a5ed1528fb724db29042e3",
+  "development_manifest_sha256": "ef6cfd015b9dfe18caf425200ead8f5f2d580f77e6c865d2c6e6618d508d3856",
+  "development_cache_sha256": "643cbdfb27d3a3024261e07d37dea48a59160a8b9a1cd7ec2cf193a5f113f75d",
+  "train_ids": [
+    "MD_DY_1Y_FZ",
+    "MD_DY_3Y_FD",
+    "MD_DY_7Y_FZ",
+    "MD_GF_1Y_FZ",
+    "MD_GF_3Y_FZ",
+    "MD_GF_7Y_FD",
+    "MD_GF_7Y_FZ",
+    "MD_TH_1Y_FZ",
+    "MD_TH_3Y_FD",
+    "SM_DY_3Y_FZ",
+    "SM_DY_7Y_FD",
+    "SM_DY_7Y_FZ",
+    "SM_GF_1Y_FD",
+    "SM_GF_3Y_FD",
+    "SM_GF_7Y_FD",
+    "SM_TH_1Y_FD",
+    "SM_TH_3Y_FZ",
+    "YZ_DY_1Y_FD",
+    "YZ_DY_1Y_FZ",
+    "YZ_DY_3Y_FD",
+    "YZ_DY_7Y_FZ",
+    "YZ_GF_3Y_FZ",
+    "YZ_GF_7Y_FZ",
+    "YZ_TH_1Y_FZ",
+    "YZ_TH_3Y_FD"
+  ],
+  "validation_ids": [
+    "MD_DY_3Y_FZ",
+    "MD_GF_1Y_FD",
+    "MD_TH_7Y_FZ",
+    "SM_DY_3Y_FD",
+    "SM_TH_1Y_FZ",
+    "SM_TH_7Y_FD",
+    "YZ_DY_7Y_FD",
+    "YZ_GF_1Y_FZ",
+    "YZ_GF_3Y_FD"
+  ],
+  "historical_test_accessed": false,
+  "code_sha256": {
+    "run_c1.py": "c150adfc111027e9aef68fb653212bfe04d5f3d31104d58e4e7c3e0db35a2bdc",
+    "common.py": "5fd30ef5c46ee2c5c3eccf5d1e370eb7cc9d6569174324cf0be2f1f33344ea39",
+    "run_baseline.py": "c1cbb5be2cd651627c0a4224850299560d01629b96b9984e9d6300fed31a9e84"
+  },
+  "uses_validation": true,
+  "random_seed": 42,
+  "baseline_archive_sha256": "602c34ac18010ef4f0a6a7b0d56a14e2bbfff9db9c4668680d001e0ca044e465",
+  "bins": 128,
+  "input_points": 8192,
+  "points_per_bin": 64,
+  "features": "sqrt(sum in contiguous bin / sum across all bins) on unchanged development representative",
+  "model": {
+    "kernel": "linear",
+    "C": 1,
+    "decision_function_shape": "ovr",
+    "train_only": [
+      "VarianceThreshold(0)",
+      "StandardScaler"
+    ]
+  },
+  "python": "3.13.2",
+  "numpy": "2.3.1",
+  "sklearn": "1.8.0",
+  "grades": {
+    "YZ": {
+      "training": [
+        "YZ_DY_1Y_FD",
+        "YZ_DY_1Y_FZ",
+        "YZ_DY_3Y_FD",
+        "YZ_DY_7Y_FZ",
+        "YZ_GF_3Y_FZ",
+        "YZ_GF_7Y_FZ",
+        "YZ_TH_1Y_FZ",
+        "YZ_TH_3Y_FD"
+      ],
+      "validation": [
+        "YZ_DY_7Y_FD",
+        "YZ_GF_1Y_FZ",
+        "YZ_GF_3Y_FD"
+      ],
+      "input_dim": 128,
+      "output_dim": 120,
+      "b1_max_decision_score_delta": 0.0,
+      "model_sha256": "9e9c9e201ab54329d8839bf1e8e2450c25de475cb985b6a56463ae1e733ca3ad"
+    },
+    "MD": {
+      "training": [
+        "MD_DY_1Y_FZ",
+        "MD_DY_3Y_FD",
+        "MD_DY_7Y_FZ",
+        "MD_GF_1Y_FZ",
+        "MD_GF_3Y_FZ",
+        "MD_GF_7Y_FD",
+        "MD_GF_7Y_FZ",
+        "MD_TH_1Y_FZ",
+        "MD_TH_3Y_FD"
+      ],
+      "validation": [
+        "MD_DY_3Y_FZ",
+        "MD_GF_1Y_FD",
+        "MD_TH_7Y_FZ"
+      ],
+      "input_dim": 128,
+      "output_dim": 120,
+      "b1_max_decision_score_delta": 0.0,
+      "model_sha256": "9ced2f2e88cc647b1a4ec6d1b97db5af594e553cda25e0b1008aabb58b0516ac"
+    },
+    "SM": {
+      "training": [
+        "SM_DY_3Y_FZ",
+        "SM_DY_7Y_FD",
+        "SM_DY_7Y_FZ",
+        "SM_GF_1Y_FD",
+        "SM_GF_3Y_FD",
+        "SM_GF_7Y_FD",
+        "SM_TH_1Y_FD",
+        "SM_TH_3Y_FZ"
+      ],
+      "validation": [
+        "SM_DY_3Y_FD",
+        "SM_TH_1Y_FZ",
+        "SM_TH_7Y_FD"
+      ],
+      "input_dim": 128,
+      "output_dim": 120,
+      "b1_max_decision_score_delta": 0.0,
+      "model_sha256": "fb870e04aee367e6c8dd5bd5ed68c13388655ecce7d1ae41f7e2d0b4ff143f29"
+    }
+  }
+}

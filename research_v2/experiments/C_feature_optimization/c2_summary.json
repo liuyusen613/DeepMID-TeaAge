@@ -1,0 +1,68 @@
+[
+  {
+    "grade": "YZ",
+    "n": 8,
+    "n1": 3,
+    "n3": 3,
+    "n7": 2,
+    "allocations": 560,
+    "eligible_correlations": 1830,
+    "high_correlations": 39,
+    "min_q": 0.22857142857142856,
+    "bh_below_05": 0,
+    "eta_top": [
+      10,
+      14,
+      27
+    ],
+    "stability_top": [
+      14,
+      26,
+      37
+    ]
+  },
+  {
+    "grade": "MD",
+    "n": 9,
+    "n1": 3,
+    "n3": 3,
+    "n7": 3,
+    "allocations": 1680,
+    "eligible_correlations": 1830,
+    "high_correlations": 256,
+    "min_q": 0.11428571428571428,
+    "bh_below_05": 0,
+    "eta_top": [
+      4,
+      47,
+      18
+    ],
+    "stability_top": [
+      47,
+      1,
+      4
+    ]
+  },
+  {
+    "grade": "SM",
+    "n": 8,
+    "n1": 2,
+    "n3": 3,
+    "n7": 3,
+    "allocations": 560,
+    "eligible_correlations": 1830,
+    "high_correlations": 46,
+    "min_q": 0.22857142857142856,
+    "bh_below_05": 0,
+    "eta_top": [
+      24,
+      19,
+      43
+    ],
+    "stability_top": [
+      35,
+      24,
+      59
+    ]
+  }
+]

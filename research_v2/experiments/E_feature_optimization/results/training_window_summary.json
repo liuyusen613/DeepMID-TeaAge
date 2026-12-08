@@ -1,0 +1,307 @@
+[
+  {
+    "grade": "YZ",
+    "segment": 14,
+    "ppm_low": 2.328125,
+    "ppm_high": 2.46875,
+    "c2_bh_q": 0.22857142857142856,
+    "domain_counts": {
+      "Fuzhou": {
+        "1Y": 2,
+        "7Y": 2,
+        "3Y": 1
+      },
+      "Fuding": {
+        "1Y": 1,
+        "3Y": 2
+      }
+    },
+    "by_year": {
+      "1Y": {
+        "n": 3,
+        "median": 0.08089089243828845,
+        "mean": 0.0805278446789732,
+        "minimum": 0.07925330723738064,
+        "maximum": 0.0814393343612505
+      },
+      "3Y": {
+        "n": 3,
+        "median": 0.08703181366140306,
+        "mean": 0.08743163453817866,
+        "minimum": 0.08544714041729762,
+        "maximum": 0.08981594953583535
+      },
+      "7Y": {
+        "n": 2,
+        "median": 0.09343762834240535,
+        "mean": 0.09343762834240535,
+        "minimum": 0.09087710677763314,
+        "maximum": 0.09599814990717757
+      }
+    },
+    "contrasts": [
+      {
+        "contrast": "3Y-1Y",
+        "full_delta": 0.006140921223114604,
+        "loo_same_direction": 8,
+        "loo_zero": 0,
+        "loo_n": 8,
+        "loo_min": 0.005348584601061884,
+        "loo_max": 0.0075329891603307525,
+        "domains": {
+          "Fuzhou": {
+            "delta": 0.005866700261633578,
+            "n_left": 1,
+            "n_right": 2
+          },
+          "Fuding": {
+            "delta": 0.008378237739185848,
+            "n_left": 2,
+            "n_right": 1
+          }
+        }
+      },
+      {
+        "contrast": "7Y-3Y",
+        "full_delta": 0.006405814681002292,
+        "loo_same_direction": 8,
+        "loo_zero": 0,
+        "loo_n": 8,
+        "loo_min": 0.0038452931162300807,
+        "loo_max": 0.008966336245774517,
+        "domains": {
+          "Fuzhou": {
+            "delta": 0.006405814681002292,
+            "n_left": 2,
+            "n_right": 1
+          },
+          "Fuding": {
+            "delta": null,
+            "n_left": 0,
+            "n_right": 2
+          }
+        }
+      }
+    ],
+    "pair_absolute_difference": {
+      "n": 8,
+      "median": 0.0007218750600942667,
+      "mean": 0.0010023357698317383,
+      "minimum": 0.00016933077097264215,
+      "maximum": 0.002460056564882851
+    },
+    "loo_top8": {
+      "B1": 7,
+      "E1": 7,
+      "E2": 7,
+      "E3": 0
+    },
+    "loo_n": 8,
+    "high_abs_pearson_partners": [
+      {
+        "segment": 4,
+        "pearson_r": -0.9037070068766064
+      }
+    ]
+  },
+  {
+    "grade": "MD",
+    "segment": 47,
+    "ppm_low": 6.96875,
+    "ppm_high": 7.109375,
+    "c2_bh_q": 0.22857142857142856,
+    "domain_counts": {
+      "Fuzhou": {
+        "1Y": 3,
+        "7Y": 2,
+        "3Y": 1
+      },
+      "Fuding": {
+        "3Y": 2,
+        "7Y": 1
+      }
+    },
+    "by_year": {
+      "1Y": {
+        "n": 3,
+        "median": 0.08563658811417643,
+        "mean": 0.08695195747350548,
+        "minimum": 0.0757015401650425,
+        "maximum": 0.09951774414129753
+      },
+      "3Y": {
+        "n": 3,
+        "median": 0.12372595391940062,
+        "mean": 0.12287088745580373,
+        "minimum": 0.11868249572517982,
+        "maximum": 0.12620421272283075
+      },
+      "7Y": {
+        "n": 3,
+        "median": 0.08622581768001088,
+        "mean": 0.08710233388010592,
+        "minimum": 0.0749322768093516,
+        "maximum": 0.1001489071509553
+      }
+    },
+    "contrasts": [
+      {
+        "contrast": "3Y-1Y",
+        "full_delta": 0.03808936580522419,
+        "loo_same_direction": 9,
+        "loo_zero": 0,
+        "loo_n": 9,
+        "loo_min": 0.03114878779166365,
+        "loo_max": 0.04305688977979115,
+        "domains": {
+          "Fuzhou": {
+            "delta": 0.033045907611003386,
+            "n_left": 1,
+            "n_right": 3
+          },
+          "Fuding": {
+            "delta": null,
+            "n_left": 2,
+            "n_right": 0
+          }
+        }
+      },
+      {
+        "contrast": "3Y-7Y",
+        "full_delta": 0.03750013623938975,
+        "loo_same_direction": 9,
+        "loo_zero": 0,
+        "loo_n": 9,
+        "loo_min": 0.030538591503917537,
+        "loo_max": 0.04314690667471939,
+        "domains": {
+          "Fuzhou": {
+            "delta": 0.02549513330969673,
+            "n_left": 1,
+            "n_right": 2
+          },
+          "Fuding": {
+            "delta": 0.05003280651176409,
+            "n_left": 2,
+            "n_right": 1
+          }
+        }
+      }
+    ],
+    "pair_absolute_difference": {
+      "n": 7,
+      "median": 0.004895845981987862,
+      "mean": 0.017223887563053476,
+      "minimum": 5.457548637038956e-06,
+      "maximum": 0.04698090917413052
+    },
+    "loo_top8": {
+      "B1": 9,
+      "E1": 9,
+      "E2": 9,
+      "E3": 9
+    },
+    "loo_n": 9,
+    "high_abs_pearson_partners": []
+  },
+  {
+    "grade": "SM",
+    "segment": 24,
+    "ppm_low": 3.734375,
+    "ppm_high": 3.875,
+    "c2_bh_q": 0.2742857142857143,
+    "domain_counts": {
+      "Fuzhou": {
+        "3Y": 2,
+        "7Y": 1
+      },
+      "Fuding": {
+        "7Y": 2,
+        "1Y": 2,
+        "3Y": 1
+      }
+    },
+    "by_year": {
+      "1Y": {
+        "n": 2,
+        "median": 0.21011460644865,
+        "mean": 0.21011460644865,
+        "minimum": 0.20854515306948782,
+        "maximum": 0.2116840598278122
+      },
+      "3Y": {
+        "n": 3,
+        "median": 0.2389927244603652,
+        "mean": 0.2395064312620958,
+        "minimum": 0.23893023301095698,
+        "maximum": 0.24059633631496527
+      },
+      "7Y": {
+        "n": 3,
+        "median": 0.20906030776496784,
+        "mean": 0.20810899464104646,
+        "minimum": 0.19639073902958254,
+        "maximum": 0.218875937128589
+      }
+    },
+    "contrasts": [
+      {
+        "contrast": "3Y-7Y",
+        "full_delta": 0.029932416695397368,
+        "loo_same_direction": 8,
+        "loo_zero": 0,
+        "loo_n": 8,
+        "loo_min": 0.025024602013586777,
+        "loo_max": 0.03626720106309003,
+        "domains": {
+          "Fuzhou": {
+            "delta": 0.043372545633378584,
+            "n_left": 2,
+            "n_right": 1
+          },
+          "Fuding": {
+            "delta": 0.025024602013586777,
+            "n_left": 1,
+            "n_right": 2
+          }
+        }
+      },
+      {
+        "contrast": "3Y-1Y",
+        "full_delta": 0.02887811801171522,
+        "loo_same_direction": 8,
+        "loo_zero": 0,
+        "loo_n": 8,
+        "loo_min": 0.02730866463255302,
+        "loo_max": 0.030447571390877393,
+        "domains": {
+          "Fuzhou": {
+            "delta": null,
+            "n_left": 2,
+            "n_right": 0
+          },
+          "Fuding": {
+            "delta": 0.02887811801171522,
+            "n_left": 1,
+            "n_right": 2
+          }
+        }
+      }
+    ],
+    "pair_absolute_difference": {
+      "n": 8,
+      "median": 0.004234926013782281,
+      "mean": 0.007120729079769558,
+      "minimum": 0.00024036921385203747,
+      "maximum": 0.02261970217949355
+    },
+    "loo_top8": {
+      "B1": 8,
+      "E1": 8,
+      "E2": 8,
+      "E3": 8
+    },
+    "loo_n": 8,
+    "high_abs_pearson_partners": []
+  }
+]

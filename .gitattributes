@@ -1,0 +1,4 @@
+# Keep experiment archives byte-for-byte compatible with their SHA-256 manifests.
+/research_v2/experiments/A_B_baseline/** -text
+/research_v2/experiments/E_feature_optimization/** -text
+/research_v2/experiments/F_final_evaluation/** -text

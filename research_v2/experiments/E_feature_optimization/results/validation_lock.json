@@ -1,0 +1,20 @@
+{
+  "frozen_at": "2026-12-06T18:46:27+08:00",
+  "fixed_validation_ids": [
+    "MD_DY_3Y_FZ",
+    "MD_GF_1Y_FD",
+    "MD_TH_7Y_FZ",
+    "SM_DY_3Y_FD",
+    "SM_TH_1Y_FZ",
+    "SM_TH_7Y_FD",
+    "YZ_DY_7Y_FD",
+    "YZ_GF_1Y_FZ",
+    "YZ_GF_3Y_FD"
+  ],
+  "label_free_prediction_sha256": {
+    "E1": "c4b56735bf02033b607870529e9585ee49e1ef1bcf6271c4fff8e1280f2ab274",
+    "E2": "7040e113dc968ad9caae91453f9dc1efd571036de8c4acb31ae8e4929100b783",
+    "E3": "c21e3e19cc0e9e63712a9bf0097e0f333fcf781bf7d4da82af22d746bd0b1415"
+  },
+  "scoring_batches": 1
+}

@@ -1,0 +1,60 @@
+{
+  "study": "historical_exploratory",
+  "bundle": "D:\\项目开发\\DeepMID\\DeepMID-main\\result\\tea_age_dual_round1\\models",
+  "test_hashes": {
+    "MD_DY_1Y_FD": [
+      "b25c078fdb90b1cec7ecad6fc6e1952c79d980416daf7ff79c8d1a9483cefddf"
+    ],
+    "MD_DY_7Y_FD": [
+      "ffeb595f8cc89a650eb6046af2cdaf7ec48fbadbf7f9eae08e9ceda77827cccd"
+    ],
+    "MD_GF_3Y_FD": [
+      "9c815da5296e807f0fa127b9cd0eb61e01b99d239e44ac9d7ce257a0a8ca1a7e"
+    ],
+    "MD_TH_1Y_FD": [
+      "9d9c394c9770fa9e7906efc90356572b17dbf1790c436a5d7f548d74d524d233"
+    ],
+    "MD_TH_3Y_FZ": [
+      "92d59bd924a4e3af34aee679ef15aaad9ba9739c66ea25f4c35a98cc75fe1d72"
+    ],
+    "MD_TH_7Y_FD": [
+      "8dd308611f46832b3326377a285b78dc385775295d95521550a8f8cc120cc0f7"
+    ],
+    "SM_DY_1Y_FD": [
+      "b5cb74858a97d5e9ad9c727c3dbdc0f3252561dd28ea9e375d3a9fa0a523f00a"
+    ],
+    "SM_GF_1Y_FZ": [
+      "5bc30f257c5c2b3859461b70204b0138d799510f144dd4c8eec4c3b34187574c"
+    ],
+    "SM_GF_3Y_FZ": [
+      "c73f036dab4de7752fffeba8218dce09d377aa380c4880b77317c44180309246"
+    ],
+    "SM_GF_7Y_FZ": [
+      "1e6197b811a41792dfc2653a2b953064f70d0fd89fdf15809b849186fae3e87d"
+    ],
+    "SM_TH_3Y_FD": [
+      "55a65783bcc91221c4c164255040c156849e81ae373a2b50902f51387e258b13"
+    ],
+    "SM_TH_7Y_FZ": [
+      "c90a52be6c310ec266f4eb7418b7c4c2bb61bd3603bbb3c2bb8ac76baf8b9b65"
+    ],
+    "YZ_DY_3Y_FZ": [
+      "4fa8db2b50051181cd6f86911c74d4c0e9f67f635916396a9867dea781afbfc8"
+    ],
+    "YZ_GF_1Y_FD": [
+      "31c1cb477140ca634f4a485c9ded747b565bcc9a9eeaa72e5287bb053c56b118"
+    ],
+    "YZ_TH_1Y_FD": [
+      "9d9e371fdbb12695ca683372e14572bcf4eda710f1f561ba84c38ff8a25d6fac"
+    ],
+    "YZ_TH_3Y_FZ": [
+      "c86f18094074db24071db2c83377f5e2ca084b1a96ef7cc9fd69c384554d8e40"
+    ],
+    "YZ_TH_7Y_FD": [
+      "ffa8f8c1d8cd09cee02b31988b2cbec06746f1efc7d15779a67692391b7366f6"
+    ],
+    "YZ_TH_7Y_FZ": [
+      "cb16feedcc9c9d4d936c01a3849aa47d5c4db7b27c9e83d37afa8acd85d7daf5"
+    ]
+  }
+}

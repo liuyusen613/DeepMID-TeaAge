@@ -1,0 +1,147 @@
+{
+  "experiment_id": "E2_svm64_log1p_seed42",
+  "grade_models": {
+    "YZ": {
+      "train_ids": [
+        "YZ_DY_1Y_FD",
+        "YZ_DY_1Y_FZ",
+        "YZ_DY_3Y_FD",
+        "YZ_DY_7Y_FZ",
+        "YZ_GF_3Y_FZ",
+        "YZ_GF_7Y_FZ",
+        "YZ_TH_1Y_FZ",
+        "YZ_TH_3Y_FD"
+      ],
+      "train_year_counts": {
+        "1Y": 3,
+        "3Y": 3,
+        "7Y": 2
+      },
+      "fit_n": 8,
+      "retained_features": 61,
+      "scaling_divisor_min": 0.001500424099137656,
+      "scaling_divisor_max": 0.2646986202417528,
+      "smallest_std_nonconstant_segments": [
+        62,
+        61,
+        60,
+        59,
+        63
+      ],
+      "svc_fit_status": 0,
+      "svc_iterations": [
+        13,
+        10,
+        16
+      ],
+      "model_sha256": "b4cbf113f97092e5e72c79480239eb82c5c915e19ad6207daee23f037352576f"
+    },
+    "MD": {
+      "train_ids": [
+        "MD_DY_1Y_FZ",
+        "MD_DY_3Y_FD",
+        "MD_DY_7Y_FZ",
+        "MD_GF_1Y_FZ",
+        "MD_GF_3Y_FZ",
+        "MD_GF_7Y_FD",
+        "MD_GF_7Y_FZ",
+        "MD_TH_1Y_FZ",
+        "MD_TH_3Y_FD"
+      ],
+      "train_year_counts": {
+        "1Y": 3,
+        "3Y": 3,
+        "7Y": 3
+      },
+      "fit_n": 9,
+      "retained_features": 61,
+      "scaling_divisor_min": 0.0026872075385308983,
+      "scaling_divisor_max": 0.5886238338989317,
+      "smallest_std_nonconstant_segments": [
+        64,
+        61,
+        62,
+        63,
+        59
+      ],
+      "svc_fit_status": 0,
+      "svc_iterations": [
+        12,
+        16,
+        16
+      ],
+      "model_sha256": "90e82f9cdff399d2ee088c678f83ee2f52a6a3484d124ee3f93beb9805549608"
+    },
+    "SM": {
+      "train_ids": [
+        "SM_DY_3Y_FZ",
+        "SM_DY_7Y_FD",
+        "SM_DY_7Y_FZ",
+        "SM_GF_1Y_FD",
+        "SM_GF_3Y_FD",
+        "SM_GF_7Y_FD",
+        "SM_TH_1Y_FD",
+        "SM_TH_3Y_FZ"
+      ],
+      "train_year_counts": {
+        "3Y": 3,
+        "7Y": 3,
+        "1Y": 2
+      },
+      "fit_n": 8,
+      "retained_features": 61,
+      "scaling_divisor_min": 0.0012980097460359478,
+      "scaling_divisor_max": 0.3768091819014462,
+      "smallest_std_nonconstant_segments": [
+        61,
+        62,
+        64,
+        59,
+        63
+      ],
+      "svc_fit_status": 0,
+      "svc_iterations": [
+        13,
+        10,
+        17
+      ],
+      "model_sha256": "1eccbd75d689411fb168752798856a5c18fc64db2964727b7d6857eea76729ca"
+    }
+  },
+  "loo_finished_at": "2026-12-06T18:46:26+08:00",
+  "predictions_written_at": "2026-12-06T18:46:27+08:00",
+  "completed_at": "2026-12-06T18:46:27+08:00",
+  "validation_batch_no": 1,
+  "qc_index": "../qc_index.csv",
+  "findings": {
+    "criteria": {
+      "validation_macro_f1_above_b1": false,
+      "corrected_yz_or_sm": false,
+      "preserved_all_b1_correct": true,
+      "loo_macro_f1_at_least_b1": true,
+      "loo_yz_1_3_errors_not_higher": true,
+      "loo_sm_3_7_errors_not_higher": true
+    },
+    "passes": false,
+    "corrected_yz_or_sm_ids": [],
+    "regressed_ids": [],
+    "validation_macro_f1": 0.7746031746031746,
+    "b1_validation_macro_f1": 0.7746031746031746,
+    "loo_macro_f1": 0.6888888888888888,
+    "b1_loo_macro_f1": 0.6888888888888888,
+    "loo_yz_1_3_errors": 1,
+    "b1_loo_yz_1_3_errors": 1,
+    "loo_sm_3_7_errors": 2,
+    "b1_loo_sm_3_7_errors": 2
+  },
+  "output_sha256": {
+    "config.json": "c8ed77454b5f154e67c59f350f531f43b955647b4bf4ae684b5753a36f82f296",
+    "loo_predictions.csv": "968dbed7143e0c36c5cbb19db84829edbe4167b2f2ac0a4872af4d69b0a86766",
+    "MD.joblib": "90e82f9cdff399d2ee088c678f83ee2f52a6a3484d124ee3f93beb9805549608",
+    "scaling_parameters.csv": "d73869cf2e999de102a58023ae8333fc853a462ca5cfe32c0ee06e24747223a8",
+    "SM.joblib": "1eccbd75d689411fb168752798856a5c18fc64db2964727b7d6857eea76729ca",
+    "validation_predictions.csv": "5d4b231e1d6b49198207f91f5ca440e4411e6f776cf234edc38cd1263d4bbeb4",
+    "validation_predictions_before_scoring.csv": "7040e113dc968ad9caae91453f9dc1efd571036de8c4acb31ae8e4929100b783",
+    "YZ.joblib": "b4cbf113f97092e5e72c79480239eb82c5c915e19ad6207daee23f037352576f"
+  }
+}

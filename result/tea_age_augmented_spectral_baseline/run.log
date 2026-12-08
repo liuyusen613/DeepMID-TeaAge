@@ -1,0 +1,18 @@
+Failed to find real location of D:\python\python.exe
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796441858.209306    6492 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796441864.873304    6492 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+[GPU] None found, using CPU
+Finished development split 1/8
+Finished development split 2/8
+Finished development split 3/8
+Finished development split 4/8
+Finished development split 5/8
+Finished development split 6/8
+Finished development split 7/8
+Finished development split 8/8
+{'method': 'averaged', 'bins': 32, 'strength': 0.03, 'auc_mean': 0.7008928571428571, 'auc_std': 0.05405945279270591}
+{'method': 'augmented', 'bins': 64, 'strength': 0.03, 'auc_mean': 0.7602040816326531, 'auc_std': 0.07528134888440442}
+[{'stage': 'holdout', 'method': 'averaged', 'step': 0, 'cutoff': 0.5, 'auc': 0.6419753086419753, 'balanced': 0.625, 'same_correct': 7, 'same_total': 9, 'cross_correct': 17, 'cross_total': 36, 'bins': 32, 'strength': 0.03, 'development_auc': 0.7008928571428571}, {'stage': 'holdout', 'method': 'augmented', 'step': 0, 'cutoff': 0.5, 'auc': 0.7160493827160495, 'balanced': 0.6805555555555556, 'same_correct': 8, 'same_total': 9, 'cross_correct': 17, 'cross_total': 36, 'bins': 64, 'strength': 0.03, 'development_auc': 0.7602040816326531}]

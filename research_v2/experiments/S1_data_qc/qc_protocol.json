@@ -1,0 +1,67 @@
+{
+  "pilot_ids": {
+    "20221013": [
+      "Q001",
+      "Q003",
+      "Q006",
+      "Q007",
+      "Q008",
+      "Q009"
+    ],
+    "20221024": [
+      "Q002",
+      "Q004",
+      "Q005",
+      "Q010",
+      "Q016",
+      "Q017"
+    ]
+  },
+  "noise_window_ppm": [
+    9.15,
+    9.45
+  ],
+  "water_window_ppm": [
+    4.5,
+    5.1
+  ],
+  "native_landmarks": {
+    "a326": [
+      3.262,
+      0.035,
+      0.014
+    ],
+    "a353": [
+      3.532,
+      0.035,
+      0.016
+    ],
+    "a692": [
+      6.919,
+      0.047,
+      0.025
+    ]
+  },
+  "review_thresholds": {
+    "snr": 10,
+    "drift_abs_ppm": 0.02,
+    "domain_robust_sd": 3,
+    "phase_imaginary_apex_ratio": 0.25,
+    "phase_negative_lobe_ratio": 0.15,
+    "phase_affected_anchors": 2,
+    "processing_exponent_min_abs_delta": 8
+  },
+  "supplemental_pair_review": {
+    "pearson_descriptive": 0.5,
+    "max_uniform_lag_ppm": 0.02,
+    "selected_after_first_blind_screen": true,
+    "changes_prepared_data": false
+  },
+  "label_inputs_to_measurement": [],
+  "analysis_ppm": [
+    0.5,
+    9.5
+  ],
+  "baseline_quantile": 10,
+  "baseline_window_points": 129
+}

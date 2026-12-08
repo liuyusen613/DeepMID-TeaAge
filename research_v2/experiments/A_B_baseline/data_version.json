@@ -1,0 +1,108 @@
+{
+  "run": "A_B_baseline",
+  "timestamp": "2026-12-06T17:33:21+08:00",
+  "original_manifest_sha256": "11de862ddfcdccfc0bf418cfb55c360745f982fd2e952391fad4078604c80cd7",
+  "dataset_manifest_sha256": "c12b83d73c90e3935a1692d0c46b2edb0abc3deb07a5ed1528fb724db29042e3",
+  "development_manifest_sha256": "ef6cfd015b9dfe18caf425200ead8f5f2d580f77e6c865d2c6e6618d508d3856",
+  "development_cache_sha256": "643cbdfb27d3a3024261e07d37dea48a59160a8b9a1cd7ec2cf193a5f113f75d",
+  "s1_snapshot_sha256": "ec15aa6f0da90b72808c5d9fec1aa365c5b4c83021e30cea4fd7856de4c92017",
+  "checked_s1_artifacts": 75,
+  "fixed_membership": {
+    "train": [
+      "MD_DY_1Y_FZ",
+      "MD_DY_3Y_FD",
+      "MD_DY_7Y_FZ",
+      "MD_GF_1Y_FZ",
+      "MD_GF_3Y_FZ",
+      "MD_GF_7Y_FD",
+      "MD_GF_7Y_FZ",
+      "MD_TH_1Y_FZ",
+      "MD_TH_3Y_FD",
+      "SM_DY_3Y_FZ",
+      "SM_DY_7Y_FD",
+      "SM_DY_7Y_FZ",
+      "SM_GF_1Y_FD",
+      "SM_GF_3Y_FD",
+      "SM_GF_7Y_FD",
+      "SM_TH_1Y_FD",
+      "SM_TH_3Y_FZ",
+      "YZ_DY_1Y_FD",
+      "YZ_DY_1Y_FZ",
+      "YZ_DY_3Y_FD",
+      "YZ_DY_7Y_FZ",
+      "YZ_GF_3Y_FZ",
+      "YZ_GF_7Y_FZ",
+      "YZ_TH_1Y_FZ",
+      "YZ_TH_3Y_FD"
+    ],
+    "validation": [
+      "MD_DY_3Y_FZ",
+      "MD_GF_1Y_FD",
+      "MD_TH_7Y_FZ",
+      "SM_DY_3Y_FD",
+      "SM_TH_1Y_FZ",
+      "SM_TH_7Y_FD",
+      "YZ_DY_7Y_FD",
+      "YZ_GF_1Y_FZ",
+      "YZ_GF_3Y_FD"
+    ],
+    "test": [
+      "MD_DY_1Y_FD",
+      "MD_DY_7Y_FD",
+      "MD_GF_3Y_FD",
+      "MD_TH_1Y_FD",
+      "MD_TH_3Y_FZ",
+      "MD_TH_7Y_FD",
+      "SM_DY_1Y_FD",
+      "SM_GF_1Y_FZ",
+      "SM_GF_3Y_FZ",
+      "SM_GF_7Y_FZ",
+      "SM_TH_3Y_FD",
+      "SM_TH_7Y_FZ",
+      "YZ_DY_3Y_FZ",
+      "YZ_GF_1Y_FD",
+      "YZ_TH_1Y_FD",
+      "YZ_TH_3Y_FZ",
+      "YZ_TH_7Y_FD",
+      "YZ_TH_7Y_FZ"
+    ]
+  },
+  "spectra_per_split": {
+    "test": 35,
+    "train": 48,
+    "validation": 17
+  },
+  "intersections": {
+    "train/validation": {
+      "sample_id": 0,
+      "sha256": 0,
+      "raw_sha256": 0
+    },
+    "train/test": {
+      "sample_id": 0,
+      "sha256": 0,
+      "raw_sha256": 0
+    },
+    "validation/test": {
+      "sample_id": 0,
+      "sha256": 0,
+      "raw_sha256": 0
+    }
+  },
+  "worktree_commit": "8231ff8957d95c7e85bcfd100944e3977b2c0585",
+  "code_hashes": {
+    "research_v2/experiments/A_B_baseline/prepare_dataset.py": "f28c1f268c718ae1d76de087e1ab3662f96d16df1c9029539fbd81a683969d99",
+    "tea_age_cohort.py": "75e444715d2e9b477e11b6c1e3297077e845792d108fe4807cfca518a9f3ca7a",
+    "tea_age_metadata.py": "6f778ad90305d6b45e156ba5e29a478356d461fd8413882124e89b0b65a38eec",
+    "DeepMID_TeaAge.py": "3f224e98c261962f68cc6fcde47cf5bcd4512c01b1ed73f26e20346d21520950",
+    "tea_age_dual.py": "bbc5a1d28471146ef1b35da8065868f73707bfeca86fa73031313932afd9c8cf",
+    "grouped_tea_age.py": "703cf2b781071dc8aacd0fccfb5de1f1890e0d47efc43f1bc8ac9593664ae008",
+    "run_augmented_grouped.py": "07f406da79b505fe435dfe440c823e818d67b41585403ff6bca0937f8e2527fb"
+  },
+  "aggregation": "equal mean of individually preprocessed views, then maximum normalization",
+  "cohort_for_models": [
+    "train",
+    "validation"
+  ],
+  "historical_array_exported": false
+}

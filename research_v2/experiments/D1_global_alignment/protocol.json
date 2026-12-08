@@ -1,0 +1,23 @@
+{
+  "experiment_id": "D1_global_alignment_svm64_seed42",
+  "development_only": true,
+  "control": "B1_seed42",
+  "control_result_sha256": "602c34ac18010ef4f0a6a7b0d56a14e2bbfff9db9c4668680d001e0ca044e465",
+  "control_config_sha256": "0d6dcc07acbc5743f8a7e71050e120816d71e836a5f064fce770156bf7f5eb32",
+  "seed": 42,
+  "template": "pointwise median of the 25 individually peak-normalized, unaligned B1 training representatives; each physical identity contributes once",
+  "search_limit_ppm": 0.02,
+  "search_step_ppm": 0.0005,
+  "score": "Pearson correlation against the single template on the same fixed grid points for every candidate and every scan",
+  "search_mask": "original 8192-point B1 grid, with both ends and the inclusive 4.5–5.1 ppm water interval guarded by the shift limit plus one grid step to protect the interpolation stencils",
+  "tie_atol": 1e-12,
+  "fallback": "zero displacement when the maximum is numerically tied, nonpositive, or undefined, or when the shifted curve has no usable signal; keep and flag unique positive boundary maxima",
+  "interpolation": "linear, evaluate input at ppm minus displacement; zero outside the input grid, no wrapping; reapply the original water mask after shifting",
+  "aggregation": "start from the frozen per-scan B1 cache and use the B1 equal-weight arithmetic mean and peak normalization after alignment",
+  "features": "original B1 64 contiguous areas, area fraction and square root",
+  "model": "one B1 pipeline per grade, VarianceThreshold(0), StandardScaler, linear SVC C=1, OVR decision scores and Seed 42",
+  "training_diagnostic": "report shifts and paired Pearson on the same fixed nonwater points before and after alignment; the shared template includes these training identities",
+  "primary_metric": "pooled validation Macro-F1 across 1Y, 3Y and 7Y on the fixed nine physical identities",
+  "secondary_metrics": "hits, accuracy, balanced accuracy, per-grade metrics, and all nine paired predictions",
+  "prespecified_validation_cases": ["YZ_GF_1Y_FZ", "YZ_GF_3Y_FD", "SM_DY_3Y_FD"]
+}

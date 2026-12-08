@@ -1,0 +1,96 @@
+{
+  "status": "blocked_for_independent_final_evaluation",
+  "unit": "sample_id",
+  "identity_and_scan_counts": {
+    "train": {
+      "identities": 25,
+      "spectra": 48
+    },
+    "validation": {
+      "identities": 9,
+      "spectra": 17
+    },
+    "test": {
+      "identities": 18,
+      "spectra": 35
+    }
+  },
+  "current_manifest_intersections": {
+    "train/validation": {
+      "sample_id": 0,
+      "sha256": 0,
+      "raw_sha256": 0
+    },
+    "train/test": {
+      "sample_id": 0,
+      "sha256": 0,
+      "raw_sha256": 0
+    },
+    "validation/test": {
+      "sample_id": 0,
+      "sha256": 0,
+      "raw_sha256": 0
+    }
+  },
+  "historical_cells_supported": 9,
+  "historical_samples_per_cell": 2,
+  "current_holdout_vs_legacy_training": {
+    "legacy_d2o": {
+      "train_identity_overlap": 18,
+      "test_identity_overlap": 6,
+      "current_holdout_scans_in_legacy_train": 31,
+      "holdout_identities_with_exact_scan_match": 18
+    },
+    "legacy_d2o_v2": {
+      "train_identity_overlap": 18,
+      "test_identity_overlap": 6,
+      "current_holdout_scans_in_legacy_train": 31,
+      "holdout_identities_with_exact_scan_match": 18
+    }
+  },
+  "historical_evaluation_identity_overlap": {
+    "dual_round1": 18,
+    "web_preset_replay": 18,
+    "adjacent_tuning_evaluation": 18,
+    "blend_evaluation": 18,
+    "browser_fixed_evaluation": 18
+  },
+  "historical_overlap_with_other_reference_folds": 18,
+  "grouped_supervised_descriptive_effects_identity_overlap": 18,
+  "s1_anchor_pilot_spectra_by_role": {
+    "test": 3,
+    "train": 5,
+    "validation": 4
+  },
+  "s1_anchor_pilot_historical_identities": 3,
+  "s1_technical_pairs_by_role": {
+    "test": 17,
+    "train": 23,
+    "validation": 8
+  },
+  "this_stage_holdout_spectra_read": 0,
+  "this_stage_holdout_predictions": 0,
+  "sources_sha256": {
+    "research_v2/experiments/A_B_baseline/dataset_manifest.csv": "c12b83d73c90e3935a1692d0c46b2edb0abc3deb07a5ed1528fb724db29042e3",
+    "research_v2/experiments/A_B_baseline/development_manifest.csv": "ef6cfd015b9dfe18caf425200ead8f5f2d580f77e6c865d2c6e6618d508d3856",
+    "research_v2/experiments/A_B_baseline/data_version.json": "12d5cee437e7306db0933d0852a9075ab2d0a3897f2319a598272750a3d75706",
+    "sample_audit/historical_split_membership.csv": "1edcbfd39dfebd28a6a5e8c2545db72cc6fcce9085a828b4af0d7b2f9d563138",
+    "research_v2/experiments/S1_data_qc/split_check.json": "e928d12c1531a3f32dcf50ee389cb779cfbae4f16d5b40150fa6aec37ab5884c",
+    "research_v2/experiments/S1_data_qc/qc_protocol.json": "3aab7ef3d20eed66b73ef1c06c0382e87c4b583c4c6b598d059b1c848b138d08",
+    "research_v2/experiments/S1_data_qc/qc_pairs.csv": "355aedd64e84609357fbe0eeca2369b9846440e071e7ed12a46714e9a821f497",
+    "result/tea_age_dual_round1/holdout/predictions.csv": "85baca9a67c70a14d86e221d826cbcb4acdcddf2107376dedc21a12bb13dc08e",
+    "result/tea_age_dual_round1/holdout/historical_web_replay.csv": "05acb9423ff3b3722e25e7cef0265df39fcaf8d8c666a528522698bd75855b98",
+    "result/tea_age_adjacent_tuning/holdout_predictions.csv": "6d6bde69a5c5f1410f4a4f7b97e3368c5f1b1543b38e24e19d4509976908a235",
+    "result/tea_age_prediction_blend/holdout_predictions.csv": "91a71dbf41499e3feb7b0024781079c3672bae0eeeccb65627a245a7b1775af7",
+    "result/tea_age_browser_robustness/predictions.csv": "4bf2e117f97e0bdc501148dac6172f951847e528c7fc30ea51d0681d9d601e4f",
+    "result/tea_age_reference_library/sample_splits.csv": "530c7be86d7911abb182b5dfe5994134ced10c24f60b2c5c6dcfc8b767666fc9",
+    "result/tea_age_grouped/ledger.csv": "60edba0e2d2a62f600cc051c1daf104454463a16c2d653881493485bab1642e1",
+    "grouped_tea_age.py": "703cf2b781071dc8aacd0fccfb5de1f1890e0d47efc43f1bc8ac9593664ae008",
+    "实验日志.md": "42f3f360fe4a0873573c61cb16b477d0e74d615fef18ae0dec4d181d26d4746a",
+    "run_adjacent_year_tuning.py": "0d6895bdea2baaffbcde4132f34351b633f19521ebb71f426036d13bde564ff2",
+    "run_prediction_blend.py": "2a0db7972a8bfb350d5d046e83c60e6be6893239ad742256fad29950966dd5b6",
+    "tea_age_dual.py": "bbc5a1d28471146ef1b35da8065868f73707bfeca86fa73031313932afd9c8cf",
+    "sample_audit/data_leakage_check.md": "e65610c5e20a3144f1a9f5229feaa6578fb39f5e854843b6bdd13cec38b83401",
+    "research_v2/experiments/C_feature_optimization/NEXT_STAGE_DECISION.md": "e7cde0a88607a5a871d70330bc0496e0a2564996759fbc2ece6f679ce7eb56be"
+  }
+}
